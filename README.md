@@ -6,7 +6,7 @@ Mostly based on Atelier Rorona Plus PSVita version.
 - All event dialogue ported from the Vita version
 - All NPC dialogue ported
 - Item names, monster names, traits, effects, recipe books, weapon/armor/acc names ported
-- 3DS only extra story ~Atelier Astrid~ translated
+- 3DS only extra story ~ Atelier Astrid ~ translated
 - All UI including menu, synthesis, and battle translated using the original text from the Vita version
 - Tutorials translated using the original text from the Vita version
 
