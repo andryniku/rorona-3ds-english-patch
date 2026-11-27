@@ -2,7 +2,7 @@
 
 Mostly based on Atelier Rorona Plus PSVita version.
 
-### What's translated or ported
+## What's translated or ported
 - All event dialogue ported from the Vita version
 - All NPC dialogue ported
 - Item names, monster names, traits, effects, recipe books, weapon/armor/acc names ported
@@ -11,27 +11,27 @@ Mostly based on Atelier Rorona Plus PSVita version.
 - Tutorials translated using the original text from the Vita version
 
 
-### What's not translated or ported
+## What's not translated or ported
 - The game main logo
 - All images in the Library/Help (the description itself has been translated)
 - Japanese text in the tutorials, except for the text highlighted in pink
 
 
-**No English dub option.**
+### No English dub option.
 
 
-Some menu terms and other text had to be shortened or adjusted to fit the 3DS's smaller UI. Here are a few examples:
+Some menu terms and other text had to be shortened or adjusted to fit the 3DS's smaller UI. Examples:
 - Quality → Qual.
 - Quantity → Qty.
 - Lightning → Ltng.
 - Earth → Erth.
 
 
-### How to install the patch
+## How to install the patch
 1. Prepare your legally obtained ROM.
 2. Download the English patch
 3. Download DotNet3DSToolkit here:
-   (https://github.com/evandixon/DotNet3dsToolkit/releases/tag/1.4.6)
+   https://github.com/evandixon/DotNet3dsToolkit/releases/tag/1.4.6
 5. Extract DotNet3DSToolkit Zip and open `Toolkitform.exe`.
 6. Go to the **Extract** tab, select your ROM and output folder, choose Auto then click **Extract**.
 7. Open your extracted ROM folder.
