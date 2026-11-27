@@ -1,7 +1,6 @@
-# rorona-3ds-english-patch
-Atelier Rorona: The Alchemist of Arland 3DS English Patch
+# Atelier Rorona: The Alchemist of Arland 3DS English Patch
 
-Based on Atelier Rorona Plus from PSVita version.
+Mostly based on Atelier Rorona Plus PSVita version.
 
 ### What's translated or ported
 - All event dialogue ported from the Vita version
@@ -11,18 +10,22 @@ Based on Atelier Rorona Plus from PSVita version.
 - All UI including menu, synthesis, and battle translated using the original text from the Vita version
 - Tutorials translated using the original text from the Vita version
 
+
 ### What's not translated or ported
 - The game main logo
 - All images in the Library/Help (the description itself has been translated)
 - Japanese text in the tutorials, except for the text highlighted in pink
 
+
 **No English dub option.**
+
 
 Some menu terms and other text had to be shortened or adjusted to fit the 3DS's smaller UI. Here are a few examples:
 - Quality → Qual.
 - Quantity → Qty.
 - Lightning → Ltng.
 - Earth → Erth.
+
 
 ### How to install the patch
 1. Prepare your legally obtained ROM.
