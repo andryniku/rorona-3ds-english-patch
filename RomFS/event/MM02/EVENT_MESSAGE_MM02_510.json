@@ -1,0 +1,212 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "おう、嬢ちゃん。丁度いいところに来たな。\nこないだ頼まれた件、なんとかなりそうだぜ",
+  "en": "Hey, kiddo. Good timing. I think\nI might be able to help you with\nyour request."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "こないだ…？\nえっと、わたし何か頼みましたっけ？",
+  "en": "My request...? Did I ask you\nfor something?"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "忘れたのかよ！？\nほら、前に嬢ちゃんでも使えるような\n武器や防具が欲しいって言ってただろ？",
+  "en": "Didja forget already!? Remember, you<CLNR><CLNR><CLNR><CLNR>\nwere talking about how you wanted\nsome equipment?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ。そう言えばそんなことお願いしたかも…",
+  "en": "Oh yeah...I think I remember\nsaying something like that..."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "ったく、そりゃねえぜ。\nこっちは嬢ちゃんのために、\nずーっと色々考えてたってのによ…",
+  "en": "Really...? Great! I spent so many\nhours thinking up good ideas for\nyou..."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ご、ごめんなさい！\nえっと、もう作ってくれたんですか？",
+  "en": "I-I'm so sorry! Um, so were\nyou able to make something\nfor me?"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "いや、これから作る",
+  "en": "No, not yet."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "これから？",
+  "en": "Oh...?"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "おう、オレもいろいろ考えてな。\n嬢ちゃんの武器を作るのは簡単だが、\nちゃちな武器じゃ、他の客には売れやしねえ",
+  "en": "Well, I can make you weapons, but I'd<CLNR><CLNR><CLNR><CLNR>\nwant to sell them to other customers,\nas well."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "でも、それじゃ商売にならねえから、\n嬢ちゃんにとんでもない値段で\n買ってもらうしかなくなるんだが…",
+  "en": "Otherwise, you'd have to pay me\na ton to make custom equipment\njust for you."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ、わたし、お金全然持ってないですよ？",
+  "en": "B-but I don't have any\nmoney..."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "嬢ちゃんの懐具合ぐれえ分かってるよ。\nじゃあ、どうしたら安く作れるか…",
+  "en": "I'm aware of that! So I was\nthinking about a way to cut down\nthe budget..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "答えは一つ。\n嬢ちゃんが自分で材料を採ってくりゃいい",
+  "en": "The only way is for you to go　　　　　\ngather the materials yourself."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "自分で材料を…な、なるほど！",
+  "en": "Ooh, that's a good idea!"
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "んで、こっからは少し長くなるが、\n耳かっぽじってよーく聞いてくれよ",
+  "en": "This is gonna be a lot of　　　　　　　\ninformation, but listen carefully."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "…と、こんな感じだ。\n何か分からねえことはあるか？",
+  "en": "...And that's about it. Do you　　　　\nhave any questions?"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、あの一つだけ。\n武器を作るためのインゴット、ですか？\nその材料はどこで採れるのかなーって…",
+  "en": "Just one...where can I go to\nfind...ummm...what did you call\nit? Ingots...?"
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "そりゃあ、この辺だったら\nアーランド国有鉱山だろうな",
+  "en": "Probably in the Arland National\nMines."
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "アーランド国有…鉱山？",
+  "en": "The...National Mines?"
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "こっから西の方に、\nちょっと歩いたとこにある鉱山だよ",
+  "en": "You can get there on foot. It's\nto the West from here."
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "今は寂れちまったが、少し前までは、\nこの街で使う金属は、全部そこから\n掘り出してきてたんだぜ",
+  "en": "All the metals in this town used\nto come from there."
+ },
+ {
+  "index": 21,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "へえ…分かりました。\n後で行ってみます！",
+  "en": "Oh...okay, I'll go check it out\nlater!"
+ },
+ {
+  "index": 22,
+  "jenis": "dialog",
+  "pembicara": "ID 14",
+  "jp": "おう、気をつけてな。このオレが\n嬢ちゃんのためだけに武器を作るんだ。\nとびっきりの材料拾ってこいよ！",
+  "en": "Just be careful when you go\nthere. And make sure to get the\nbest materials!"
+ },
+ {
+  "index": 23,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "武器調合が行えるようになりました。",
+  "en": "You can now conduct Equipment\nSynthesis."
+ },
+ {
+  "index": 24,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "武器調合のチュートリアルを確認しますか？",
+  "en": "Would you like to view the Equipment\nSynthesis Tutorial?"
+ },
+ {
+  "index": 25,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "武器調合は武器や防具を作る調合です。",
+  "en": "Equipment Synthesis is used to make\nweapons and armor."
+ },
+ {
+  "index": 26,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "ハゲルに話しかけて「武器調合」を選択し、\n必要な材料とお金を渡せば、\n装備品を作ってもらうことができます。",
+  "en": "Talk to Hagel and select Order\nEquipment, then give him the money\nand the right ingredients."
+ },
+ {
+  "index": 27,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "装備によって必要な材料が決まっている点は\n普通の調合と同じですが、\n日数は経過しません。",
+  "en": "Unlike normal synthesis, Equipment\nSynthesis uses no days. Ingots or Cloth\nare needed."
+ },
+ {
+  "index": 28,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "詳しくはメニューの図鑑から、\n武器調合についてのヘルプを\n確認してください。",
+  "en": "Please go to the Library from the Main\nMenu to view the help on Equipment\nSynthesis."
+ },
+ {
+  "index": 29,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "参考書「<CLGR>鍛冶の基本<CLNR>」を受け取りました。\n<CLBL>アーランド国有鉱山<CLNR>に行けるように\nなりました。",
+  "en": "Received <CLGR>Basic Blacksmith<CLNR>. You can\nnow access the <CLBL>National Mines<CLNR>."
+ }
+]

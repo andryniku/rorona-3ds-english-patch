@@ -1,0 +1,107 @@
+[
+ {
+  "index": 0,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "…う？あれ、朝…？\nなんでわたし、床に寝て…",
+  "en": "...Is it morning already? Why　　　　　\nam I sleeping on the floor?"
+ },
+ {
+  "index": 1,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "そうだ、結局昨日、\n師匠が部屋から出てきてくれなくて。\n仕方ないから床で本を読んでて…",
+  "en": "Oh yeah, I was reading the\nbook and then I fell asleep..."
+ },
+ {
+  "index": 2,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "はっ！そうだ、師匠は！？",
+  "en": "*gasp* Wh-where's\nMaster!?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠？師匠ー！？…いない、逃げられた…\nうう、本当にわたしがやらないと\nいけないのかな…",
+  "en": "Master? Master!? ...She's\ngone. So this really is　　　　　\nhappening..."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "絶対に無理だよ…\nでもやらないと、アトリエが…ん？\nなんだろ、これ",
+  "en": "I can't do this...but if I don't, the\nworkshop will be... Huh? What's\nthis?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "手紙？師匠の字だ…どれどれ",
+  "en": "A letter...from Master?"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "お前なら大丈夫。\nお前ならやれる。\n私はお前を信じている",
+  "en": "\"Don't worry, you can do this. I\nbelieve in you.\""
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "………。\n………。\n………。",
+  "en": "..."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そうだったんだ…\n師匠はわたしのこと信頼して…",
+  "en": "That's right... Master believes in\nme..."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "分かりました！見ててください！\n師匠の遺志は、わたしが立派に\n継いでみせます！",
+  "en": "I can do this! Master, I will\ndo my best to carry on your\nlegacy!"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "勝手に死んだことにしないでほしい\nものだが…まあよしとするか。\n単純過ぎて、少々拍子抜けではあるが",
+  "en": "...She's making it sound like I'm dead<CLNR><CLNR><CLNR><CLNR>\nor something. Her simple-mindedness\nis really impressive."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "はてさて、どの程度の暇つぶしになるかな…",
+  "en": "Anyway, I wonder how long she'll\nlast?"
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "でも、アトリエの仕事をするっていっても、\n何から手をつければいいのかな",
+  "en": "So, what should I start with?"
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "んーっと、まずは…",
+  "en": "Hmmm..."
+ },
+ {
+  "index": 14,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "錬金釜、およびベッド？のアクセスの説明\n予定地",
+  "en": "Go to the cauldron or bed for more\ninformation."
+ }
+]

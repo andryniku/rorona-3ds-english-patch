@@ -1,0 +1,121 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ふう…どうやら無事、\n依頼をこなしてくれたようだな。\n安心した",
+  "en": "Whew...I'm glad you were able to\ncomplete what we needed from\nyou."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "城の者達も君と同じくらい働いてくれれば、\nこんなに苦労せず済むものを…",
+  "en": "I wouldn't have so much work\nto do now if everyone else　　　　　　\nwas working as hard as you..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "それだけならまだしも、今年は王まで…\nどいつもこいつも…",
+  "en": "First of all, the King needs to\nbecome a better example for his\nservants..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ス、ステルクさん？\n段々顔が怖くなってますけど…",
+  "en": "Ummm...are you alright?"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "む…すまない。\nどうも平常心を失っているようだな、私は",
+  "en": "Oh, sorry about that...I guess\nI'm more stressed out than I\nthought."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "……よし、もう大丈夫だ。\nでは、次の依頼の内容を伝える",
+  "en": "...Alright, let's talk about your\nnext assignment."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "多少の不備はあるが、まあ許容範囲だな。\n不足している分に関しては、\n私の方でどうにかしておこう",
+  "en": "There's still some room for\nimprovement, but it was satisfactory.<CLNR><CLNR><CLNR>\nI'll take care of the rest."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "すみません…ステルクさん忙しそうなのに",
+  "en": "I'm sorry...I know you're really\nbusy."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "気にしなくていい。\nこれだけ忙しければ、\n今さら多少仕事が増えても変わらないからな",
+  "en": "Don't mention it. This little amount of\nwork on top of what I already have isn't<CLNR><CLNR><CLNR><CLNR>\ngonna affect me much."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "さて。それでは、次の依頼内容を伝えておく",
+  "en": "Now, let me give you your next\nassignment."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "………これは…むう…",
+  "en": "This is...hmmm..."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、あの…ダメ、でしたか…？",
+  "en": "Wh-what do you think...?"
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ダメとまでは言わないが…\nこちらで改めて、色々手配する必要があるな",
+  "en": "It's not horrible, but...I'll have\nto do some reorganizing on my\nend."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "参った…君の仕事には、\nそれなりに期待していたのだが…",
+  "en": "*sigh* I was expecting more from\nyou..."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ご、ごめんなさい！\nあの、次はもっとがんばりますから！",
+  "en": "I'm so sorry! I'll do better next\ntime!"
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ、是非そうしてくれ…ふう…",
+  "en": "Please do... *sigh*"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…気落ちしている場合ではないな。\nよし、気を切り替えて次の依頼の話に移る",
+  "en": "I don't have time to be upset.\nLet's move on to your next\nassignment."
+ }
+]

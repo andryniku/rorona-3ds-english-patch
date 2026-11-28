@@ -1,0 +1,121 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う…ど、どうしよう…今日が期限なのに…\nお城からの依頼、終わってない…",
+  "en": "Ugh...oh no! I'm not done with the\nassignment, and the deadline's\ntoday..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わああ！どうしよどうしよ！\nアトリエが潰れちゃう！\n師匠に怒られるー！",
+  "en": "Wahhh! What am I gonna do!? Master<CLNR><CLNR><CLNR><CLNR>\nis gonna be so angry at me if the\nworkshop gets closed down!"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "別に怒りはしないぞ。\nお仕置きはするかもしれんが",
+  "en": "I won't be mad, but I will find　　　　\nsome way of punishing you."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "きゃあ！？い、いたんですか、師匠…\nごめんなさい、ごめんなさい！\nごめんなさいー！",
+  "en": "Agh! Wh-when did you...? I'm\nsorry! I'm so sorry! Please forgive\nme!"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "あーあー、大声を出すな、頭に響く。\nお前が一回や二回失敗することは、\n最初から折込済みだ",
+  "en": "Okay, okay, stop yelling. You're giving<CLNR><CLNR><CLNR>\nme a headache. I knew you would\nfail once or twice."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "で、でも…\n失敗したらアトリエ潰れちゃうのに、\nなのにわたし…ぐすっ…",
+  "en": "B-but...the workshop is gonna...\n*sob*"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "だから折込済みだと言っているだろう。\nちゃんと備えはしてある",
+  "en": "As I said, I knew this was gonna\nhappen. I already prepared for\nthis to happen."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "備えって…もしかして、\n師匠が依頼やってくれたんですか？",
+  "en": "So...did you...do the assignment\nfor me?"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "誰がそんな面倒なことをするものか",
+  "en": "Why would I do that?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "それじゃダメじゃないですか！\nあー、やっぱりアトリエ潰れちゃうんだー！",
+  "en": "Th-then...! Ahhh, it's all over!"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "だから大声を出すな。\nほら、これを持っていけ",
+  "en": "Stop yelling. Here, take this with\nyou."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？なんですか、この手紙？\nすごく汚れてますけど",
+  "en": "A letter...? But it's all worn out and\ndirty."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "十年以上前のものだからな。\nそれをステルケンブルクに渡せば、\n万事解決だ",
+  "en": "It's from over a decade ago. Just\nhand it to Sterk, and everything\nwill be fine."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "この手紙で、ですか…？\n何が書いてあるんですか？",
+  "en": "Okay... What's the letter\nabout?"
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "それはあいつから聞くといい。\nその方が面白そうだからな",
+  "en": "You should ask him about that.\nIt would be more interesting that\nway."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うーん、本当に大丈夫なのかな…\nでも他に方法はないし、\n今は師匠を信じるしか…",
+  "en": "Hmmm... Can I really trust\nher? I guess I don't have a\nchoice..."
+ },
+ {
+  "index": 16,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "<CLGR>古ぼけた手紙<CLNR>を受け取りました。",
+  "en": "Received <CLGR>Old Letter<CLNR>."
+ }
+]

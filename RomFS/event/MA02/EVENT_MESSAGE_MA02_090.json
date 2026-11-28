@@ -1,0 +1,72 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "お、ロロナ。丁度いいところに帰ってきたな",
+  "en": "Hey, Rorona. Good timing."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "ほら。この間の旅行の土産だ",
+  "en": "Here, this is a souvenir from our\nlast trip."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "あら、ロロナ。丁度今、\nアトリエに行こうかと思ってたのよ",
+  "en": "Hi, Rorona. We were just\nabout to come see you at the\nworkshop."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "はい、これ。この間の旅行のお土産。\n大事に使いなさいね",
+  "en": "Here you go. It's a souvenir from\nour last trip."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ただいまー…って、\nやっぱり二人ともいないか",
+  "en": "I'm home! ...Of course, they're\nnot here."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ん？何か置いてあるみたい",
+  "en": "Oh? Is that a note?"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ロロナへ。\nまたしばらく、二人で出かけてきます。",
+  "en": "\"Rorona, we're going on\nanother trip. We'll be gone for\nawhile.\""
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "この間の旅行のお土産を置いておきますので、\n大事に使ってね。母より",
+  "en": "\"I've left a souvenir for you from our\nlast trip. Please take good care of it.\"<CLNR><CLNR><CLNR>\nSigned, \"your mother.\""
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "またわたしだけ置いてけぼり…\nはあ。もう慣れちゃったけどね…",
+  "en": "They left me again... *sigh* I'm\nused to it by now..."
+ },
+ {
+  "index": 9,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "<CLGR>%S<CLNR>をもらいました",
+  "en": "Received <CLGR>%S<CLNR>."
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "お帰りなさいませ、マスター",
+  "en": "Welcome back, Master."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ただいまー。\nん？ほむちゃん、何を持ってるの？",
+  "en": "Hi, Homhom! What've you got\nthere?"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "マスターへの届け物です。\n留守中でしたので、\nホムが代わりに預かりました",
+  "en": "This is for you. We signed for　　　　　\nit, since you were not here."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わたしに届け物？なんだろ？",
+  "en": "For me? I wonder what it is?"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "薬のビン？何の薬かな？",
+  "en": "A medicine bottle?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "ここに何か注意書きが。\n…絶対に開けるな、と記載されています",
+  "en": "There is a note. It says, \"Don't\nopen the bottle!\""
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "開けるなって言われてもなあ…",
+  "en": "What, I can't open it?"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そう言われると、\n逆に開けたくなっちゃうよね…えいっ",
+  "en": "Hmm...when someone tells me not to\ndo something, it only makes me want<CLNR><CLNR><CLNR><CLNR>\nto do it even more..."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "……ん？\nな、なに？この匂いは…",
+  "en": "...Huh? Do you smell that?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "そのビンから発生していると思われます",
+  "en": "It appears to be coming from the\nbottle."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うわ、くさっ！\nうえええ…\nど、どうしよう！？",
+  "en": "Eww, it stinks! Ughhh, wh-what\nshould I do!?"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "ひとまず蓋を閉じて、\n外に避難してはどうでしょうか",
+  "en": "How about close the lid, and go\noutside?"
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そ、そうだね。よし、これで！",
+  "en": "Good idea!"
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はあ、はあ…\nうー、気持ち悪い…",
+  "en": "*huff* *huff* ...Ugh, I feel sick."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "開けるなという物を\nわざわざ開けるからです",
+  "en": "You should have obeyed the\ninstructions."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "だって、気になっちゃったし…どうしよう。\nあんなにくさいと、アトリエ使えないよね…",
+  "en": "But I was curious! What should\nI do now? We can't go back in\nthere..."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "はい。換気に一日はかかると思われます。\n今日は仕事になりません",
+  "en": "It would probably take a whole\nday to ventilate. We cannot do\nany work today."
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "だよね…はあ。\n誰があんな物送ってきたんだろう…",
+  "en": "*sigh* ...I wonder who sent that to\nme?"
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "くくく…こうも思い通りにいくとはな",
+  "en": "Heh heh heh. I didn't think it　　　　\nwould work so well."
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "だが、この程度では終わらんぞ。\n貴様が音を上げるまで、\nもっと嫌がらせを続けてやる…",
+  "en": "But this isn't over yet. I'm\ngonna make you suffer even\nmore..."
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わざわざ書いてくれてるんだし、\n開けないほうがいいよね。\nどっかにしまっとこ",
+  "en": "So I guess I shouldn't open it,\nright? I'll just put it somewhere\nfor safekeeping."
+ },
+ {
+  "index": 21,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "しかし、開けてはいけない物を、\n何故わざわざ送ってきたのでしょうか？",
+  "en": "Who would send you\nsomething that should never\nbe opened?"
+ },
+ {
+  "index": 22,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わたしに聞かれても…\nでも、たしかにヘンだよね",
+  "en": "I don't know. It sure is\nstrange."
+ },
+ {
+  "index": 23,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "なんだと…開けるなと書かれていれば、\n絶対に開けたくなるのが人情ではないのか？",
+  "en": "What...!? Don't normal people\nopen things when they're told\nnot to?"
+ },
+ {
+  "index": 24,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "むう、小娘と思ってなめていたが、\nなかなかどうして、頭が切れる奴かもしれん。\nまた新たな策を練り直さねばいかんな…",
+  "en": "Hmm, I might be underestimating her<CLNR><CLNR><CLNR><CLNR>\nintelligence. I should come up with\nanother plan..."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うわ、本当にいっぱいいるなあ…",
+  "en": "Whoa...there are so many..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "一匹ずつ倒していくしかないよね…\nはあ、大変そうだなあ",
+  "en": "I guess I have to get them one\nby one... This is gonna be a lot of\nwork..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "これを使えば、もしかしたら…\nえいっ！",
+  "en": "Maybe if I use this... Yah!"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ、わ。みんな逃げてく…\nやった！これならばっちりだね！",
+  "en": "Th-they're all running away...\nYay! This is great!"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、やった！モンスターが逃げてく！\n何匹か残ってるけど、\nこれくらいなら倒せるよね！",
+  "en": "Yay! They're running away! There\nare only a few more left, but I think I<CLNR><CLNR><CLNR>\ncan handle them."
+ }
+]

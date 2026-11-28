@@ -1,0 +1,149 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ただいまー",
+  "en": "I'm home!"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "あら、ロロナ。お帰りなさい",
+  "en": "Hi, Rorona."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "どうしたんだ？\n急に帰ってくるなんて珍しい",
+  "en": "What's going on? We weren't\nexpecting you."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うん、ちょっと話したいことがあって…",
+  "en": "I have something to tell you..."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "あらあら。ふうん、大変そうねえ",
+  "en": "Oh, uh huh, that's too bad."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "お母さんが言うと、\n全然大変に聞こえないよ…",
+  "en": "You don't sound very\nsympathetic..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "ふむ…まあ、心配はいらないだろう。\nなんせお前には、私達の命を救ってくれた\n素晴らしい先生がついているんだしな",
+  "en": "Hmm...well, you shouldn't worry\ntoo much. You're in good hands\nwith Astrid."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠のせいで、余計大変なんだけどね…",
+  "en": "Actually, Master always\nseems to make things more\ncomplicated..."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "それでね、しばらく忙しくなるから、\nこれまでみたいにちょくちょく\n帰って来れなくなると思うんだけど…",
+  "en": "Anyway, I'm gonna be busy for a\nwhile, so I won't be able to come visit<CLNR><CLNR><CLNR>\nyou as often as I used to..."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "まあ、それは丁度いいわねえ",
+  "en": "It's good timing, anyway."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…え？丁度いい？",
+  "en": "...Good timing?"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "いや、実はな。母さんと二人で\nしばらく旅行でも行こうかって話を\nしていたところなんだ",
+  "en": "Your mother and I are planning\non going on a trip for a while."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "そうなの。二人っきりで、\n若い頃の思い出の地を巡ろうかって",
+  "en": "We want to go visit some places\nby ourselves."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "二人っきりで？わたしは？",
+  "en": "Just the two of you? What about\nme?"
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "だって、ロロナは忙しいんでしょ？",
+  "en": "You're going to be busy,\nright?"
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "それは、そうだけど…\nどれくらいで帰ってくるの？",
+  "en": "Yeah, but...when are you coming\nback?"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "そうだなあ。一ヶ月か二ヶ月か…\nまあ、その辺は適当に",
+  "en": "Hmmm, in a month or two...? I'm\nnot sure, actually."
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そんな長い間？\nずるいよ。二人だけでそんな…",
+  "en": "That's so long... It's not fair..."
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "そんな顔しないで。\nちゃんとお土産買ってきてあげるから。ね？",
+  "en": "Don't make that face. We'll　　　　　\nmake sure to bring you back\nsome souvenirs. Okay?"
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "お前の分もしっかり楽しんでくるからな",
+  "en": "And don't worry. We'll make sure\nto have enough fun for all three\nof us."
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うー、納得いかない…",
+  "en": "Ughh, that's not fun for me..."
+ }
+]

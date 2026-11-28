@@ -1,0 +1,107 @@
+[
+ {
+  "index": 0,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "ん…むにゃ…うう…\nうわあっ！？な、何この音！？",
+  "en": "Hrrm...mmm... Whoa!\nWh-what's happening!?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "おはようございます。マスター",
+  "en": "Good morning, Master."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うん、おはよう…じゃなくて！\nほむちゃん、この音何なの？",
+  "en": "Oh, good morning... I mean,\nwhat's with all the noise!?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "アトリエの近くで、\n工事が行われているようです",
+  "en": "It looks like there is construction\nnearby."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "工事？そんなの聞いてないよ…\nじゃあしばらく、この音続くの？",
+  "en": "Construction? I didn't hear anything\nabout that. Does that mean we have to<CLNR><CLNR><CLNR><CLNR>\nput up with this noise for a while?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "その心配は無用かと思われます。\n先ほどグランドマスターが、\n鬼の形相で出て行かれましたから",
+  "en": "We do not think so. Grand\nMaster is on her way over\nthere."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠が？\nあー、そうだよね。師匠は怒るよね。\n寝てるの邪魔されたら…",
+  "en": "Oh, Master, huh? Yeah, I\ndidn't think she would put up\nwith this."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、音が止まった",
+  "en": "Huh? The noise stopped."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠。おかえりなさ…",
+  "en": "Master, how did...?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "…寝なおす。絶対に起こすな。\n何があってもだ",
+  "en": "...I'm going back to sleep.\nDon't wake me up under any\ncircumstances."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい…",
+  "en": "Okay..."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "こ、怖かった…",
+  "en": "Man, she looked angry..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Hom",
+  "jp": "はい。あの顔でにらまれては、\n工事も中止せざるをえないでしょう",
+  "en": "Yes. No one would continue to\nwork construction after seeing her\nlike that."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "工事してた人達、大丈夫かな…",
+  "en": "I hope everything's okay..."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "ち、師匠の方が出張ってくるとはな…\n今回は失敗か。\nだが次こそは…！",
+  "en": "Damn, I didn't think she would\ninterfere with this. I failed this　　　　\ntime, but next time...!"
+ }
+]

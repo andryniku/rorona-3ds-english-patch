@@ -1,0 +1,135 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "おい、そこの騎士！\nこれはどういうことだ！",
+  "en": "Knight! Explain this to me!"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "………。",
+  "en": "..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "おい！この私が呼んでいるんだ！\nそこの騎士！",
+  "en": "Hey! Are you listening to\nme!?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…私の名はステルケンブルクです。\nいい加減覚えていただけると嬉しいのですが",
+  "en": "...My name is Sterkenburg. I\nwould appreciate it if you would\ncall me by that."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "貴様の名前など知ったことか！\nどういうことかと聞いているんだ！",
+  "en": "I don't care what your name is!\nI'm asking for an explanation\nhere!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "いきなりどういうことかと問われても\n答えようがありません。\n何についてのご質問ですか？",
+  "en": "Could you at least tell me what you're<CLNR><CLNR><CLNR>\ntalking about? I'm not sure what kind\nof explanation you need."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "白々しいことを！\nアトリエのことに決まっているだろう！",
+  "en": "Don't act like you don't\nknow! I'm talking about the\nworkshop!"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "何故あんなアトリエ一つ潰すのに、\n一年以上もかかっているのだ！",
+  "en": "It's been a year already! Why\nhasn't it closed down yet!?"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "発言にはお気をつけください。\n我々はアトリエを潰すためではなく、\n力量を量るために依頼を出しているのです",
+  "en": "Please, watch how you phrase that.\nWe're not trying to close the workshop\ndown. We're evaluating their abilities.<CLNR><CLNR><CLNR>"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "建前はどうでもいい！\nこの一年で私の開発計画がどれだけ狂ったか\n貴様は理解しているのか！？",
+  "en": "Like that matters! Do you know\nhow much it's set back my plans for<CLNR><CLNR><CLNR>\ndeveloping our kingdom!?"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "私の計画が狂った分だけ、\n国の利益も損なわれているんだぞ！",
+  "en": "We're losing out on profit that\nwe could be generating!"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "損なわれた利益は、あのアトリエが\nもたらしてくれているでしょう",
+  "en": "I'm sure the workshop will\nmake up for that lost profit in\nthe future."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "どうだかな。貴様のように\nあのアトリエに肩入れしていれば、\nそういう風に見えるのかもしれんが",
+  "en": "Oh yeah? Your opinion sounds\na bit biased to me."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "私は一人の騎士として、\n常に王の意向に沿うよう動いております。\n恥じ入るべき点は一つもありません",
+  "en": "As a knight, I'm always working\nto fulfill our King's intentions. I　　　　\nhave nothing to be ashamed of."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "ふん、よかろう。\nならばこちらにも考えがある…",
+  "en": "Hmph, fine. I'll just have to do　　　　\nwhatever it takes on my end."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…何をなさるつもりかは存じませんが、\nことと場合によっては、\n黙って見ている訳にはいかなくなりますよ",
+  "en": "...I don't know what you're planning,\nbut depending on the legality of it, I<CLNR><CLNR><CLNR>\nmay have to interfere."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "生意気な口を利くな、騎士風情が",
+  "en": "What an insufferable knight..."
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…何を企んでいるのやら。\nあいつがアトリエにいる以上、\n余計な心配はいらないだろうが…",
+  "en": "...As long as Astrid's there, I'm\nsure she'll take care of any\nproblems..."
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "いや、逆に騒ぎが大きくなる可能性が高いな。\n面倒なことにならなければいいが…",
+  "en": "On second thought, she might just\nmake things worse. Hopefully, there<CLNR><CLNR><CLNR><CLNR>\nwon't be any trouble..."
+ }
+]

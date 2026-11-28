@@ -1,0 +1,72 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…ふう。なんだかんだで、\nもう一年経っちゃったのかあ",
+  "en": "*sigh* This past year went by so\nfast..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "最初に師匠にアトリエを任された…\nっていうか丸投げされた時にはどうなるかと思ったけど、なんとかここまで…",
+  "en": "I didn't know what was gonna happen<CLNR><CLNR><CLNR><CLNR>\nwhen Master forced me to take over\nthe workshop..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "………。",
+  "en": "..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はっ！ダメダメ。\n終わった気になるのは早いって。\nまだ二年も残ってるんだから！",
+  "en": "No, Rorona! This isn't over\nyet! Don't let your guard\ndown!"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "よし、気合を入れ直して次の依頼を始めよう。\nがんばるぞー！",
+  "en": "I should get started on the　　　　\nnext assignment. Go me!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "そうか、もう一年経つのか…早いものだな。\n最初はただ、面白半分で\nやらせてみただけだったのに",
+  "en": "It's been a year already, huh? I\ndidn't think she would last this\nlong."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "もしこのまま最後までやり遂げるようなら、\nその時は…",
+  "en": "If she's able to last all of the way\ntill the end..."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "いや、先のことはその時考えるとするか",
+  "en": "...Oh well, I'll think about that\nwhen the time is right."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "もうしばらく、弟子の成長を見守る\n師匠の気分を味わうのも悪くはないしな",
+  "en": "It's not bad, watching my pupil\ngrow from the shadows like\nthis."
+ },
+ {
+  "index": 9,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "王国祭に参加したため\n仲間がパーティから外れています。\n採取に出かける際は注意してください。",
+  "en": "Before you gather, note that your party\nmembers were removed after the\nAnnual Festival."
+ }
+]

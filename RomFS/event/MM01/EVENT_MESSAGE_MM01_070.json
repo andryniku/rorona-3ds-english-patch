@@ -1,0 +1,93 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うう、ついに結果発表…\n大丈夫かな、いきなり失格とかになったら…\nううううう…",
+  "en": "*sigh* I hope I did alright... I\ndon't wanna fail the first one...\nUghhh..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "すまない、待たせてしまったようだな",
+  "en": "Sorry to keep you waiting."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "い、いえ！全然待ってないです！はい！",
+  "en": "Oh, no, don't worry! I wasn't\nwaiting! Nope, not at all!"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…相当緊張しているようだな。\n君の置かれた状況を考えれば無理もないが、\nもう少し心を落ち着けてほしい",
+  "en": "...Loosen up a bit. Although, I\nknow where you're coming from.\nJust try to relax a little."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい…そうだ、深呼吸！\nすーはー、すーはー…",
+  "en": "Okay, you're right... Deep\nbreath time! *big inhale*\nAhh..."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…落ち着いたか？",
+  "en": "...Do you feel better now?"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい。なんとか",
+  "en": "Yes, thank you."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "よし。では早速結果を…",
+  "en": "Okay, now for your\nevaluation..."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あー！待って！\nもうちょっと待ってください！",
+  "en": "Ahh! Wait! Could you please\nhold on for a second?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…待つのは構わないが、\nそれで結果が変わるわけでもないぞ",
+  "en": "...I don't mind, but waiting\nnow isn't going to change the\nevaluation."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う…そうですよね。ごめんなさい…",
+  "en": "Ugh...you're right. I'm sorry."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "では、もういいな。改めて…\n今回の君の仕事に対する評価を\n発表させてもらう",
+  "en": "Well, now...let me announce\nyour evaluation for this　　　　　　\nassignment."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "お、お願いします！",
+  "en": "O-okay!"
+ }
+]

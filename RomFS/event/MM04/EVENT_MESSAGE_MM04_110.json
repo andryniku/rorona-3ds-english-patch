@@ -1,0 +1,23 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、これ調合してたら\n王国祭終わっちゃうなあ…どうしよう？",
+  "en": "Uh oh, the festival will end before\nI finish synthesizing. What should\nI do?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "いいや。\nお祭りよりお仕事の方が大事だもん",
+  "en": "Oh well, work is more important\nthan the festival."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うーん、やっぱり気になるし…\nちょっとだけ見てこよっと",
+  "en": "Hmm...I should go check out the\nfestival..."
+ }
+]

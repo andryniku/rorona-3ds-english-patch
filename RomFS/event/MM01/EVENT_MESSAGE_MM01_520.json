@@ -1,0 +1,135 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "……あ。あれって…なんか懐かしいなあ…",
+  "en": "Aww, that brings back\nmemories..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "………。",
+  "en": "..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ロロナ？\n何道の真ん中でぼけーっとしてんのよ",
+  "en": "Rorona? What are you doing\nhere?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、くーちゃん。\nあれあれ。オルトガ遺跡を見てたの",
+  "en": "Hey, Cory. I was just looking at\nthe Ortoga Ruins."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ああ、懐かしいわね。\n小さい頃、よくあそこで遊んだっけ",
+  "en": "We used to go play there all　　　　　\nthe time when we were little."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "モンスターが出るようになってからは\n全然行かなくなっちゃったけど",
+  "en": "Until monsters started appearing\nthere."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うん。真っ暗になるまで遊んでて、\n怖くて帰れなくなったりもしたよね",
+  "en": "Yeah, remember that one time\nwhen it got so dark that we　　　　　　\ncouldn't find our way home?"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "あ、あたしは平気だったけどね。\nあんたが泣いてたから、\n仕方なく一晩一緒にいてあげたけど",
+  "en": "I-I was fine, but I had to stay with\nyou 'cause you wouldn't stop\ncrying."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そうだったっけ？\nくーちゃんが先に泣いてたような記憶が…",
+  "en": "Oh, I thought you started crying\nfirst..."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "そ、そんなわけないでしょ！\n泣いてたのはあんたよ！絶対に！",
+  "en": "N-no way! It was definitely you\nwho was crying!"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そうだったかなあ…まあいいや。\nねえ、くーちゃん。久しぶりに行ってみない？",
+  "en": "Hmm...oh well. Do you\nwanna try going there again\nsometime?"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "はあ？もう子供じゃないんだし、\nあんなとこで遊ばなくても…",
+  "en": "Uhh...we're not little children anymore,<CLNR><CLNR><CLNR>\nyou know? There are other places that\nwe can hang out at..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "まあでも、ちょっとくらいなら\nいいかもしれないわね。あんたが\nどうしてもって言うならだけど",
+  "en": "But if you really want to, I guess\nI don't mind..."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あの頃は気づかなかったけど、\n結構面白い材料とか採れると思うんだ",
+  "en": "I didn't notice anything back then, but<CLNR><CLNR><CLNR>\nI think I might be able to find some\ninteresting ingredients over there."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "へ、材料…？\nあ、ああそう。仕事目的で行くのね…",
+  "en": "Oh, ingredients...right! It's for\nwork..."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "昔拾って帰った石とか、残ってないかなあ。\n面白い色してたし、\n金属とか色々含まれてると思うんだけど…",
+  "en": "I wonder if I still have the rocks I used<CLNR><CLNR><CLNR>\nto collect from there? They might\ncontain rare minerals and metals..."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "知らないわよ、石ころのことなんて！ふん！",
+  "en": "Who cares about the rocks!?\nHmph!"
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？な、なんで怒ってるの？\nくーちゃんってばー！",
+  "en": "Why are you so mad all of a\nsudden? Cory!"
+ },
+ {
+  "index": 18,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "<CLBL>オルトガ遺跡<CLNR>に行けるようになりました。",
+  "en": "You can now go to <CLBL>Ortoga Ruins<CLNR>."
+ }
+]

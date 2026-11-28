@@ -1,0 +1,30 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ、すごい人。\nそっか、もうお祭り始まってるんだ",
+  "en": "Whoa, there are so many\npeople... Oh yeah, it's the\nfestival..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "どうしよう、ちょっと見ていこうかな…",
+  "en": "Should I look around?"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "よし、見ていこっと。\nせっかく一年に一度のお祭りだもんね。",
+  "en": "It only happens once a year,\nright? I should enjoy it."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うーん、気になるけど…\nダメダメ！今日はお仕事しないと！",
+  "en": "Hmm...I wish I could, but... No!\nI have work to do!"
+ }
+]

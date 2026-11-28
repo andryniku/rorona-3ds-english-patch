@@ -1,0 +1,226 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "…ねえ、まだ終わらないの？",
+  "en": "...Don't you have enough\nyet?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "もうちょっとだけ。\nもうちょっとでカゴがいっぱいになるから",
+  "en": "Just a little more. My Basket is\nalmost full."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "早くしなさいよ。\nなんかさっきから、へんな物音が聞こえて…",
+  "en": "Hurry up! I keep hearing this\nweird noise..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…くーちゃん、もしかして怖がってる？",
+  "en": "...Are you scared?"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "なっ！？そんなわけないでしょ！\n誰がこんな森で怖がって…",
+  "en": "N-no way! Why would I be\nscared!?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "きゃあああああっ！？\n\nわああああああっ！？",
+  "en": "Aghhhh!\n\nWahh!"
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わああああああっ！？",
+  "en": "Wahh!"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "で、出た！\nやだ、こっち来ないでえええ！",
+  "en": "Wh-what is that...!? Get away\nfrom us!"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はあ、はあ…なんとかなったね…",
+  "en": "*huff* *huff* ...We barely made\nit."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ふ、ふん！全然大したことないじゃない。\nモンスターごとき、あたしにかかれば楽勝よ",
+  "en": "Hmph! That was nothing. No\nmonster stands a chance against\nme."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…くーちゃん、すっごい悲鳴上げてたね",
+  "en": "...You screamed so loud."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "な、それは…\nあんたの方が声大きかったじゃない！",
+  "en": "What!? Yours was louder!"
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ、ご、ごめん。そんなに怒らないで",
+  "en": "Huh? I'm sorry, don't be mad at\nme."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "もう！くだらないこと言ってないで、\nさっさと帰るわよ！",
+  "en": "Ugh! Just shut up. Let's go."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、待って。置いてかないでー！",
+  "en": "Wait! Don't leave me!"
+ },
+ {
+  "index": 15,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "探索地では、モンスターが\nフィールド上をうろうろしていて、\nこれにさわると戦闘になります。",
+  "en": "Monsters roam the gathering points. A\nbattle starts if you touch one."
+ },
+ {
+  "index": 16,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "Ｙボタンで杖を振ることができます。",
+  "en": "Press Y to swing your staff."
+ },
+ {
+  "index": 17,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "モンスターに杖を当てると、\n有利な状態で戦闘を始めることができます。",
+  "en": "If you hit a monster with your staff, you\ncan start the battle with the advantage."
+ },
+ {
+  "index": 18,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "戦闘は敵か味方が全滅すると終了します。",
+  "en": "The battle ends when either side is\ncompletely defeated."
+ },
+ {
+  "index": 19,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "味方全員のＨＰが０になると、\nアトリエに戻されてしまいます。",
+  "en": "If the whole party's HP drops to 0, you'll\nbe sent back to the workshop."
+ },
+ {
+  "index": 20,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "もちろん帰りの日数も経過してしまうので、\n注意してください。",
+  "en": "Of course, the days for the trip back will\npass too, so be careful."
+ },
+ {
+  "index": 21,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "戦闘では、タイムカードの上から順番に、\n移動と行動をセットで行います。",
+  "en": "In battle, characters move and act in\norder from the top of the time card."
+ },
+ {
+  "index": 22,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "移動では、水色で表示されたグリッドの中\nならどこでも移動することができますが、\n移動範囲はキャラクターごとに異なります。",
+  "en": "When moving, you can go anywhere in\nthe light blue grid, but the range differs\nfor each character."
+ },
+ {
+  "index": 23,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "また、移動中は十字ボタンの上ボタンと\n下ボタンで画面のズームイン・ズームアウト\nを行うことができます。",
+  "en": "While moving, press Up or Down on the\n+Control Pad to zoom in and out."
+ },
+ {
+  "index": 24,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "移動の後は、攻撃やスキルのコマンドを選択\nして行動しましょう。選んだ行動の種類に\nよって、タイムカードの位置が変化します。",
+  "en": "After moving, choose a command like\nAttack or Skill. Your time card moves\ndepending on the type of action."
+ },
+ {
+  "index": 25,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "攻撃できる対象が近くにいない場合、待機\nコマンドが選択できます。待機は防御より\nも早く行動順が回ってきます。",
+  "en": "If no target is in range, you can choose\nWait. Waiting gets your next turn sooner\nthan Defend."
+ },
+ {
+  "index": 26,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "キャラクターによっては、近づかなくても\n使える攻撃やスキルがあります。いろいろ\n試して有利に戦いを進めましょう。",
+  "en": "Some characters have attacks or skills\nthat work from a distance. Try different\nthings to gain the upper hand."
+ },
+ {
+  "index": 27,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "また、Ｙボタンで攻撃、Ｌボタンでアイテム\nＲボタンでスキルのコマンドをショート\nカットできます。活用してください。",
+  "en": "You can also use shortcuts: Y for\nAttack, L for Items, and R for Skills.\nMake good use of them."
+ },
+ {
+  "index": 28,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "錬金術士は、カゴにあるアイテムを使って\n攻撃したり回復したりできます。",
+  "en": "Alchemists can use the items in their\nbasket to attack or heal."
+ },
+ {
+  "index": 29,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "味方の行動によって、アシストゲージが\n溜まっていきます。アシストゲージが\n溜まると、アシストが可能になります。",
+  "en": "Your party's actions fill the Assist\nGauge. When it's full, you can use\nan assist."
+ },
+ {
+  "index": 30,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "表示されたボタンを押すことで、\nロロナの後に続いて攻撃したり、\nロロナを守ったりできます。",
+  "en": "Press the button shown on screen to\nfollow up Rorona's attack or protect her."
+ },
+ {
+  "index": 31,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "オートバトルでは、対象を選択するだけで\n移動と攻撃を自動で行ってくれます。",
+  "en": "In Auto Battle, just choose a target\nand the character will move and attack\nautomatically."
+ }
+]

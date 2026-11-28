@@ -1,0 +1,16 @@
+[
+ {
+  "index": 0,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "探索地は、複数の小さなマップで構成されて\nいます。最初は一つのマップしか選べません\nが、クリアすれば新しいマップへ進めます。",
+  "en": "Gathering points consist of several small\nmaps. Clear one to access the next."
+ },
+ {
+  "index": 1,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "クリアしたマップは何度でも探索することが\nできます。また、どのマップを探索しても、\n必ず一日が経過します。",
+  "en": "You can revisit cleared maps any\nnumber of times. Each map visited\ncosts one day."
+ }
+]

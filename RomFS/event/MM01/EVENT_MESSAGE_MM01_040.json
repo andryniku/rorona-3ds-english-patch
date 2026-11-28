@@ -1,0 +1,121 @@
+[
+ {
+  "index": 0,
+  "jenis": "teriak",
+  "pembicara": "ID 96",
+  "jp": "ばさっばさっ",
+  "en": "*flap* *flap* *flap*"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ん？何か音が…\nわあ！？",
+  "en": "Huh? What's that noise...?\nWhoa!"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 96",
+  "jp": "くるっぽー！",
+  "en": "Koo koo!"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ハ、ハト？びっくりしたあ…\nん？足に手紙がついてる…\nわたしに届けにきてくれたの？",
+  "en": "A pigeon...? You scared me...\nHuh? What's that on your foot?\nIs it for me?"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 96",
+  "jp": "くるっぽー！",
+  "en": "Koo koo!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ありがとう。でも誰からだろう？\nハトを飼ってる知り合いなんて…\nあ。ステルクさんからだ。どれどれ…",
+  "en": "Thank you. I wonder who it's from?<CLNR><CLNR><CLNR>\nI don't know anyone who has pet\npigeons... Oh, it's from Sterk..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 96",
+  "jp": "ばさっばさっ",
+  "en": "*flap* *flap* *flap*"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、またハトだ",
+  "en": "Hey, it's the pigeon."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 96",
+  "jp": "くるっぽー！",
+  "en": "Koo koo!"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "こんにちは、ハトさん。\nまたお手紙を持ってきてくれたの？",
+  "en": "Hello, little birdy. Do you have a\nletter for me?"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "ID 96",
+  "jp": "くるっぽー！",
+  "en": "Koo koo!"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ありがとう。どれどれ…",
+  "en": "Thank you. Let's see..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "不在のようだったので手紙にて失礼する。\n依頼の期限が近づいているので、\n老婆心ながら連絡させてもらった",
+  "en": "\"I wanted to see how you were\ndoing on your assignment, since the<CLNR><CLNR><CLNR><CLNR>\ndeadline is coming up.\""
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "改めて書くことでもないが、\n依頼をこなせなければ、\n君のアトリエは取り潰しとなってしまう",
+  "en": "\"As you already know, the workshop<CLNR><CLNR><CLNR><CLNR>\nwill be closed down if you don't\ncomplete the assignment.\""
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ゆめゆめ忘れることのないよう、\n注意して欲しい",
+  "en": "\"Just keep that in mind, and do\nyour best.\""
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ステルクさん…心配してくれたんだろうけど、\n逆にプレッシャーが…",
+  "en": "I know he's just worried, but\nthis is putting more pressure\non me..."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うう、大丈夫かなあ。\nなんだが不安になってきた…",
+  "en": "...I hope I'll be okay."
+ }
+]

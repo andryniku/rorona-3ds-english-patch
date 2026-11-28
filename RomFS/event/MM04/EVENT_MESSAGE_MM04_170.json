@@ -1,0 +1,429 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "あ…ロロナ、ちゃん？",
+  "en": "Rorona...?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、りおちゃん",
+  "en": "Hi, Liona!"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "こんにちは…あれ？\nなんか疲れてるみたいだけど、大丈夫？",
+  "en": "You look awfully tired. Are you\nalright?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、大丈夫大丈夫。ちょっとイベントで\nはしゃぎ過ぎちゃっただけだから",
+  "en": "Oh yeah, I'm fine. I just got\na little too excited during the\nevent."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "りおちゃんは参加してなかったの？\nキャベツ祭",
+  "en": "Oh, were you in the event,\ntoo?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "うん。私はずっと劇をやってたから…",
+  "en": "No, I was at the theater..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そっか、残念。一緒に参加できたら、\nもっと楽しかったかもって思ったんだけど",
+  "en": "I think it would've been more　　　　　\nfun if you were there with me."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "私と、一緒に…？",
+  "en": "Me...?"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、結果発表みたい。ちょっと待っててね",
+  "en": "Oh, I think they're about to\nannounce the results. Can you\nhold on a sec?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "う、うん",
+  "en": "Okay, sure."
+ },
+ {
+  "index": 10,
+  "jenis": "teriak",
+  "pembicara": "ID 69",
+  "jp": "お待たせしましたー！\nキャベツ祭の優勝者、いよいよ発表です！",
+  "en": "Hi, everyone! We now have the\nfinal results!"
+ },
+ {
+  "index": 11,
+  "jenis": "teriak",
+  "pembicara": "ID 69",
+  "jp": "栄えある第一回、キャベツ祭の優勝者は…",
+  "en": "The honorable winner of the\nCabbage Fair is..."
+ },
+ {
+  "index": 12,
+  "jenis": "teriak",
+  "pembicara": "ID 69",
+  "jp": "美少女錬金術士のロロナちゃんです！\nはい、みんな拍手！",
+  "en": "Our very own beautiful　　　　　　　　\nalchemist, Rorona! Please give\nher a round of applause!"
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、え？わたし？\nって、美少女って何！？",
+  "en": "What? Me? Beautiful!?"
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "わ…すごい。\nおめでとう、ロロナちゃん",
+  "en": "That's great... Congratulations,\nRorona."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、ありがと…って、本当にわたし？\n何かの間違いじゃないかな？えっとえっと…",
+  "en": "Thanks...but is that right? It's not\na mistake, is it?"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "うろたえてる場合じゃないみたいよ。\nほら、みんなあなたを待ってるみたい",
+  "en": "Calm down. Everyone is waiting\nfor you."
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "ID 65",
+  "jp": "だな。司会のねーちゃんなんか、\n笑いながらこっちを睨みつけてるぜ",
+  "en": "Yeah. That MC lady is smiling,\nbut she looks frustrated at the\nsame time."
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う、うそ？ど、どうしよ…\nちょ、ちょっと行ってくる！",
+  "en": "Really? Oh no... I-I'll be right\nback!"
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "う、うん。行ってらっしゃい",
+  "en": "Okay, good luck."
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "お、やっと出てきたわね",
+  "en": "There you are."
+ },
+ {
+  "index": 21,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ああ、あのその、ごめんなさい！\nわたしなんかが優勝しちゃって！",
+  "en": "Um, well, I'm so sorry! I didn't　　　　\nthink I was gonna win!"
+ },
+ {
+  "index": 22,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "なんで謝るの？\nほら、しゃんとして！胸を張って！",
+  "en": "Why are you apologizing?\nStraighten up! Be proud of\nyourself!"
+ },
+ {
+  "index": 23,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい！",
+  "en": "Uh, okay!"
+ },
+ {
+  "index": 24,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "よろしい。\nさて、ロロナちゃんには優勝賞品として\nメルクリウスの瞳が贈られます",
+  "en": "Good girl. Rorona will receive\na Mercurious Eye as her\nprize."
+ },
+ {
+  "index": 25,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "さらに副賞として…なんと！\n名誉あるキャベツ娘の称号が授与されます！\nおめでとう！",
+  "en": "And also...the honorary\ntitle of Cabbage Girl!　　　　\nCongratulations!"
+ },
+ {
+  "index": 26,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、ありがと…ええ！？\nきゃ、きゃべつむすめ！？",
+  "en": "Th-Thank you very...what!?\nCabbage Girl!?"
+ },
+ {
+  "index": 27,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "はい皆さん！\nキャベツ娘に今一度、盛大な拍手を！",
+  "en": "Everyone, please give it up to\nher one more time!"
+ },
+ {
+  "index": 28,
+  "jenis": "3",
+  "pembicara": "ID 71",
+  "jp": "いいぞー！キャベツ娘ー！",
+  "en": "Go, Cabbage Girl!"
+ },
+ {
+  "index": 29,
+  "jenis": "3",
+  "pembicara": "ID 88",
+  "jp": "キャベツ娘かわいいー！",
+  "en": "Cabbage Girl, you're so cute!"
+ },
+ {
+  "index": 30,
+  "jenis": "3",
+  "pembicara": "ID 72",
+  "jp": "よっ！キャベツ娘！世界一！",
+  "en": "You're number one in my book,\nCabbage Girl!"
+ },
+ {
+  "index": 31,
+  "jenis": "3",
+  "pembicara": "ID 73",
+  "jp": "キャベツ娘ー！結婚してくれー！",
+  "en": "Marry me, Cabbage Girl!"
+ },
+ {
+  "index": 32,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ちょ、そんな…\nやめてー！こんな称号いらないー！",
+  "en": "N-no...stop it! I don't wanna be\nCabbage Girl!"
+ },
+ {
+  "index": 33,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ううう…恥ずかしかったあ…",
+  "en": "*sigh* That was so\nembarrassing..."
+ },
+ {
+  "index": 34,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "おつかれさま、キャベツ娘",
+  "en": "Good job, Cabbage Girl."
+ },
+ {
+  "index": 35,
+  "jenis": "dialog",
+  "pembicara": "ID 65",
+  "jp": "いい名前もらったじゃねーか。キャベツ娘",
+  "en": "Cabbage Girl...that's a great\nname."
+ },
+ {
+  "index": 36,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "お、おめでとう。キャベツ娘…ちゃん",
+  "en": "Congrats, Cabbage...Girl..."
+ },
+ {
+  "index": 37,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "三人そろって呼ばないでよ！",
+  "en": "Stop it!"
+ },
+ {
+  "index": 38,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "え、ご、ごめんなさい。\n喜んでるのかと思ったから…",
+  "en": "I-I'm sorry. I thought you were\nhappy..."
+ },
+ {
+  "index": 39,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "全然喜んでないよ。はあ…",
+  "en": "Not at all... *sigh*"
+ },
+ {
+  "index": 40,
+  "jenis": "dialog",
+  "pembicara": "ID 65",
+  "jp": "本気で落ち込むなよ。\nせっかくの祭の日だってのによ",
+  "en": "Oh, cheer up. You're at the\nfestival!"
+ },
+ {
+  "index": 41,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "そうそう。\n気分直しに一緒に遊びに行きましょうよ。\nリオネラも一緒に、ね？",
+  "en": "That's right! Why don't we go look<CLNR><CLNR><CLNR>\naround and enjoy ourselves? That\nincludes you too, Lionela."
+ },
+ {
+  "index": 42,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…そうだね。よし！遊んで全部忘れよう！\n行こ、りおちゃん",
+  "en": "...Good idea! Alright, let's leave\nthis behind us and go have fun,\nLiona!"
+ },
+ {
+  "index": 43,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "私も…？いいの？",
+  "en": "I can come, too?"
+ },
+ {
+  "index": 44,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "もちろんだよ。\nほら、早く早く！",
+  "en": "Of course! Hurry!"
+ },
+ {
+  "index": 45,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "ぐずぐずしないの。\nリオネラが来ないと私達も動けないでしょ",
+  "en": "Let's go, Lionela. We can't move\nif you don't."
+ },
+ {
+  "index": 46,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "う…うん！",
+  "en": "Okay!"
+ },
+ {
+  "index": 47,
+  "jenis": "teriak",
+  "pembicara": "ID 69",
+  "jp": "天才少年料理人イクセル君です！\nはい、みんな拍手！",
+  "en": "Genius Chef, Iksel! Please　　　　　　\ngive him a round of applause!"
+ },
+ {
+  "index": 48,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ、イクセくんが優勝なんだ。\nすごいすごい！",
+  "en": "Whoa, that's great! Way to go,\nIksy!"
+ },
+ {
+  "index": 49,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "あら？\n負けたのに元気そうね",
+  "en": "Why are you so happy? You lost,\nright?"
+ },
+ {
+  "index": 50,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "元々優勝できると思ってなかったし。\nそれに十分楽しんだから",
+  "en": "I wasn't expecting to win\nanyway. Plus, I had so much\nfun!"
+ },
+ {
+  "index": 51,
+  "jenis": "dialog",
+  "pembicara": "ID 65",
+  "jp": "前向きだな。\nどっかの誰かにも見習ってほしいぜ",
+  "en": "Way to be optimistic. I wish\nsomeone would learn a little from\nyou."
+ },
+ {
+  "index": 52,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "う…ごめんなさい…",
+  "en": "Ugh...I'm sorry..."
+ },
+ {
+  "index": 53,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "言ってるそばからこれだからね…\nもう、これくらいで落ち込まないの！",
+  "en": "Oh cheer up, Lionela!"
+ },
+ {
+  "index": 54,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あああ、りおちゃん、元気出して…\nそうだ。今から一緒にお祭見学に行こう？",
+  "en": "Aww, Liona...oh, I know! Do you\nwanna check out the festival with\nme?"
+ },
+ {
+  "index": 55,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "え…？一緒に…？",
+  "en": "Together...?"
+ },
+ {
+  "index": 56,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うん。せっかくのお祭なんだし、\n楽しまないと損だよ。ほら",
+  "en": "Yeah, it'll be so much fun!"
+ },
+ {
+  "index": 57,
+  "jenis": "dialog",
+  "pembicara": "ID 6",
+  "jp": "あ…うん！",
+  "en": "Okay!"
+ },
+ {
+  "index": 58,
+  "jenis": "dialog",
+  "pembicara": "ID 66",
+  "jp": "…なんか私達、おじゃま虫かしらねえ",
+  "en": "...We shouldn't bother them."
+ },
+ {
+  "index": 59,
+  "jenis": "dialog",
+  "pembicara": "ID 65",
+  "jp": "だなあ…\nま、いいんじゃねーか？その方がさ",
+  "en": "Yeah... Oh well..."
+ },
+ {
+  "index": 60,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "<CLGR>メルクリウスの瞳<CLNR>を手に入れた。",
+  "en": "Received <CLGR>Mercurious Eye<CLNR>."
+ }
+]

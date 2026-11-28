@@ -1,0 +1,44 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ふんふふーん…ん？",
+  "en": "La la la... Huh?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わ！な、なにあれ？おっきいのがいる！",
+  "en": "Whoa! That monster's\nhuge!"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ど、どうしよう。戦った方がいいのかな？\n珍しい材料とか落とすかもしれないし。\nでも…",
+  "en": "Uh oh... Should I fight it? It　　　　\nmight drop something rare..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "と、とにかく。\n戦う時は注意しなくちゃね、うん",
+  "en": "Anyway, I better be careful when I\nfight."
+ },
+ {
+  "index": 4,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "探索地には時々、\nこのように通路をふさいでいる\nモンスターがいます。",
+  "en": "You will encounter monsters that are\nobstructing your pathways."
+ },
+ {
+  "index": 5,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "倒さないと先には進めませんが、\n通常のモンスターよりも強いので、\n戦う際は十分に注意してください。",
+  "en": "You need to defeat them to go further,\nbut they're stronger than the other\nmonsters, so be careful."
+ }
+]

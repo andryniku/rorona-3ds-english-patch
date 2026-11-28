@@ -1,0 +1,37 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ふんふーん…よし、こんな感じかな。\n次はこっちの材料をフラスコで…",
+  "en": "La la laa... It's looking good.\nNow I just have to use the flask\nto..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ん？何か音が…え？\nフラスコの中に…画鋲？",
+  "en": "Huh? What is this? A\nthumbtack...?"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…なんで画鋲？しかもフラスコに…",
+  "en": "...Why is this inside my\nflask?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "くくく…困惑しておるな",
+  "en": "Heh heh heh... She looks\nconfused. Excellent."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 18",
+  "jp": "私の嫌がらせはこんなものではないぞ！\nもっともっと苦しむがいい！",
+  "en": "This is just the beginning!\nRorona, I'm gonna make you\nsuffer!"
+ }
+]

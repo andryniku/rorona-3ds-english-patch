@@ -1,0 +1,107 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はーい、どうぞー",
+  "en": "Come in!"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "やあ、おじゃまするよ",
+  "en": "Hey, Rorona."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "お仕事中だったかしら？",
+  "en": "Are you working hard?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "お父さん、お母さんも！",
+  "en": "Mom! Dad!"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "ついさっき旅行から帰ってきたんだ。\nで、真っ先に娘の顔を見ようと思ってね",
+  "en": "We just got back from our trip.\nWe wanted to see you right\naway."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "むう。だったら最初から、\nわたしも連れてってくれればよかったのに…",
+  "en": "You guys should've just taken\nme with you in the first place..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "いやそうな顔ね。お土産いらない？",
+  "en": "You don't look all that happy\nto see us. Don't you want your\nsouvenirs?"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ううん、ほしい",
+  "en": "Yeah, of course I want them."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "素直でよろしい。はい",
+  "en": "Well, good. Here."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わー、ありがとう！…って、なにこれ？",
+  "en": "Yay, thank you! ...What are\nthey?"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "何って錬金術の材料だろう？\n珍しいものだって聞いたから、\nきっと喜ぶと思ったんだが…",
+  "en": "They're alchemy ingredients, aren't\nthey? I heard they're hard to find. I<CLNR><CLNR><CLNR>\nthought you'd be happy."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "嬉しいことは嬉しいんだけど、でも…",
+  "en": "I am happy, but..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "お父さんもお母さんも、\nあなたのお仕事のこと応援してるから。\nそれを使ってがんばってね",
+  "en": "We hope they will be really\nuseful for your work."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "娘へのお土産って、\n普通こういうのじゃないよね…\nなんか複雑な気分…",
+  "en": "These aren't anything like what\npeople normally get for their\ndaughters..."
+ },
+ {
+  "index": 14,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "<CLGR>マンドラゴラの根<CLNR>　×　２\n<CLGR>獣のしかばね<CLNR>　　　×　２\n<CLGR>ぷにぷに玉<CLNR>　　　　×　２　をもらいました。",
+  "en": "Received <CLGR>Mandra Root<CLNR> x2\n<CLGR>Dead Beast<CLNR> x2\n<CLGR>Puniball<CLNR> x2."
+ }
+]

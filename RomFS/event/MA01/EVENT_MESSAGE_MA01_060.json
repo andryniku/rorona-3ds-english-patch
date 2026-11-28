@@ -1,0 +1,338 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ただいまー。\nあ、珍しい！師匠がちゃんといる！",
+  "en": "I'm back! ...Master? I didn't\nthink you'd still be here."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "珍しいとはご挨拶だな。\nおや、フォイエルバッハ家のお嬢様も一緒か",
+  "en": "You make it sound like I'm never here.<CLNR><CLNR><CLNR><CLNR>\nOh, and you're with the heiress of the\nFeuerbach Family."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "その嫌味ったらしい呼び方はやめろって、\nいつも言ってるでしょ！",
+  "en": "Don't call me that!"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "そうか。では私も、\nくーちゃんと呼ばせてもらうことにしよう",
+  "en": "Fine. I'll call you Cory then, you\nknow, to be friendly."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "もっとやめて！",
+  "en": "No!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "あれもイヤ、これもイヤ…やれやれ。\nお嬢様のワガママにも困ったものだな",
+  "en": "\"I don't like this, I don't like that...\"　　　\nBoy, you're so demanding."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "きーっ！だ、誰がワガママよ！誰が！！",
+  "en": "Urrrrgh! I'm not demanding!"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あああ、二人ともケンカしないで…\nそ、それより師匠！\nお城で話を聞いてきたんですけど",
+  "en": "Ahh, p-please don't fight...　　　　　\nAnyway, I went to the castle!"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "うむ、それを聞く為に待っていたんだ。\nくーちゃんのせいで\n話が逸れてしまったじゃないか",
+  "en": "I know. I've been waiting for you to<CLNR><CLNR><CLNR>\ncome back. We just went off on a\ntangent because of Cory."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "あたしのせいにしないでよ！\nそれとくーちゃんって言うな！",
+  "en": "I didn't do anything!"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "…ふむ、なるほどな。\nいきなり取り潰すことはなかろうと\n踏んでいたが、概ね予想通りか",
+  "en": "...I see. I knew they weren't going\nto close down this workshop right\naway."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "なによ、余裕かましちゃって。\n面白くないわね",
+  "en": "Can't you at least be a little\nfreaked out? This isn't any fun\nto watch..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "アトリエが潰れちゃうー、\n国を追い出されちゃうーって、\n少しは慌てたらどうなの？",
+  "en": "Why don't you run around with your\nhands in the air, crying \"Oh no, my<CLNR><CLNR><CLNR>\nworkshop!\" or \"I'm being exiled!?\""
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "慌ててどうなるものでもないからな。\nお嬢様こそ随分落ち着いているじゃないか",
+  "en": "Panicking won't solve anything.\nBesides, you seem awfully\ncalm."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "なんであたしが慌てなきゃいけないのよ",
+  "en": "Why shouldn't I be?"
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "はあ、ロロナも冷たい友人を持ったものだ。\nこのままアトリエが潰れたら、\nロロナも街を出て行く羽目になるというのに",
+  "en": "*sigh* Rorona. And you call yourself\nher friend? You'll have to leave the\nkingdom, too, if the workshop closes.<CLNR><CLNR><CLNR>"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ええ？わ、わたしもですか！？",
+  "en": "What!? Me, too!?"
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "な、なんでよ！\nあんた一人で出て行きなさいよ！",
+  "en": "What are you talking about!?\nDon't drag her down with\nyou!"
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "なんでと言われても、ロロナは私に借金を\n抱えている身だしな。返してもらうまで\n手放すわけにはいかないだろう",
+  "en": "But Rorona owes me a ton of\nmoney. I can't let her go until she\npays it all back."
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "それとも、よもや私が、これを機に\nロロナの借金をチャラにしてやるような\n優しい人間だとでも思っていたのか？",
+  "en": "Or did you think I was going to be\nnice enough to forget all about\nthat?"
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ぬ、ぐ…そうだったわね。\nあんたが性根の腐った、\n最低の人間だってこと忘れてたわ…",
+  "en": "Ngh...you're right. I forgot\nyou're scum, rotten through and\nthrough."
+ },
+ {
+  "index": 21,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "褒め言葉と受け取っておこう",
+  "en": "I'll take that as a compliment."
+ },
+ {
+  "index": 22,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "でも！あんたもこれまでみたいに\nサボってばかりいられなくなるわよね。\nふん、それだけでもいい気味だわ",
+  "en": "Either way, this is a good lesson for\nyou! You can't just lie around all day<CLNR><CLNR><CLNR>\nlike you used to!"
+ },
+ {
+  "index": 23,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠が真面目に働けば大丈夫ですよね。\nやればできる人ですもんね！",
+  "en": "Everything will be alright,\nas long as you take this\nseriously."
+ },
+ {
+  "index": 24,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "そうだなあ。私が本気になれば、\n大抵のことはできてしまうだろうなあ",
+  "en": "Of course. I'm sure I can do\nanything if I put my mind to it."
+ },
+ {
+  "index": 25,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ですよね！あー、よかった…\nところで、さっきから何を\n作ってるんですか？",
+  "en": "Ahh, I'm so glad to hear\nthat... Anyway, what are you\nmaking?"
+ },
+ {
+  "index": 26,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "ああ、このアトリエの新しい看板だ。\n心機一転を図る意味でも、\nまずは形から入ろうと思ってな",
+  "en": "Oh this? It's just a new sign for the<CLNR><CLNR><CLNR>\nworkshop. I thought it might drum up\nsome business for us."
+ },
+ {
+  "index": 27,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "なによ、\nちゃんとやる気になってるんじゃない",
+  "en": "So you are putting some thought\ninto this."
+ },
+ {
+  "index": 28,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "よし、完成だ。\n早速付け替えるとするか",
+  "en": "It's ready. Let's go put it up."
+ },
+ {
+  "index": 29,
+  "jenis": "teriak",
+  "pembicara": "Astrid",
+  "jp": "どうだ。悪くないだろう",
+  "en": "What do you think? Not bad,\neh?"
+ },
+ {
+  "index": 30,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "わあ、かわいい看板ですね。\nふーん、ロロナのアトリエですか。\nアトリエの名前も変わってこれで…",
+  "en": "Aww, it's so cute. \"Atelier　　　　　　\nRorona\"... We're changing the\nname of the workshop, too?"
+ },
+ {
+  "index": 31,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "って、ええええええ！？",
+  "en": "...Wait, what!?"
+ },
+ {
+  "index": 32,
+  "jenis": "teriak",
+  "pembicara": "Astrid",
+  "jp": "今日からこのアトリエはお前のものだ。\nしっかり頼むぞ",
+  "en": "This workshop is yours from\nnow on. I'm counting on you."
+ },
+ {
+  "index": 33,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "頼むって、そんな！\n無理無理、絶対無理ですよ！",
+  "en": "N-no! I can't do this! It's\nimpossible!"
+ },
+ {
+  "index": 34,
+  "jenis": "teriak",
+  "pembicara": "ID 2",
+  "jp": "そうよ！無理に決まってんでしょ！\nこんなお人好しでそそっかしくておバカで\n世間知らずな子がアトリエの店主なんて！",
+  "en": "What are you thinking!? She's too\nnice, clumsy, dumb, and sheltered to<CLNR><CLNR><CLNR><CLNR>\nown a workshop!"
+ },
+ {
+  "index": 35,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "う、そこまで言わなくても…",
+  "en": "You didn't have to say all\nthat..."
+ },
+ {
+  "index": 36,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "で、でも本当に無理ですって！\nわたし、錬金術なんてできませんよ？\n師匠が全然教えてくれなかったから",
+  "en": "But it's true! I don't know　　　　　　\nanything about alchemy. You\nnever taught me anything!"
+ },
+ {
+  "index": 37,
+  "jenis": "teriak",
+  "pembicara": "Astrid",
+  "jp": "その点は抜かりない。\nほら、これをやろう",
+  "en": "Don't worry about that. Here, take\nthis."
+ },
+ {
+  "index": 38,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？なんですか、この本？",
+  "en": "A book?"
+ },
+ {
+  "index": 39,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "錬金術の基本について書かれた本だ。\n私が先代の店主に弟子入りした時、\n一番最初にもらったものでもある",
+  "en": "It's got all of the basics of alchemy\nwritten inside. My master gave this to<CLNR><CLNR><CLNR>\nme when I started training."
+ },
+ {
+  "index": 40,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？そ、そんな大事なもの、\nもらっちゃっていいんですか？",
+  "en": "It must mean a lot to you. Are\nyou sure you want me to have\nit?"
+ },
+ {
+  "index": 41,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "当然だ。お前は私の一番弟子じゃないか",
+  "en": "Of course. You're my number one\npupil."
+ },
+ {
+  "index": 42,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "師匠…ありがとうございます！\nわたし、がんばります！",
+  "en": "Master...! Thank you very much!\nI'll do my best!"
+ },
+ {
+  "index": 43,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "がんばります、じゃない！\n何上手いことのせられてんのよ！",
+  "en": "No, Rorona, stop! She's just\ntricking you!"
+ },
+ {
+  "index": 44,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "あー、一仕事したら疲れてしまった。\nこういう時は昼寝をするに限るな、うん",
+  "en": "Whew...I'm so tired from making\nthe sign. I better go take a\nnap..."
+ },
+ {
+  "index": 45,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "あ、こら！待ちなさいよ！\nあんたも嬉しそうに本読んでるんじゃない！",
+  "en": "H-hey, wait! Rorona, stop\nreading that book!"
+ },
+ {
+  "index": 46,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？あ、いけない！\n待ってくださいよ、師匠ー！",
+  "en": "What? Ohh! Master, please wait\nfor me!"
+ },
+ {
+  "index": 47,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "参考書「<CLGR>図解　初級錬金術<CLNR>」を\n受け取りました。",
+  "en": "Received <CLGR>Beginning Alchemy<CLNR>."
+ }
+]

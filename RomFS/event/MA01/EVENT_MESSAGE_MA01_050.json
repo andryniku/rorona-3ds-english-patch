@@ -1,0 +1,205 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はああ…\nなんだか大変なことになっちゃった…",
+  "en": "*sigh* I can't believe this is　　　\nreally happening..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、でも。これがきっかけで師匠も\n真面目に働いてくれるようになるかも！",
+  "en": "Hopefully, Master will finally　　　　\nbe motivated to work!"
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…なんて絶対、あるわけないよね…\nはあぁぁ…",
+  "en": "Ha, like that's going to happen...\n*sigh*"
+ },
+ {
+  "index": 3,
+  "jenis": "teriak",
+  "pembicara": "ID 2",
+  "jp": "なーにしけた面してんのよっ！",
+  "en": "What's wrong with you!?"
+ },
+ {
+  "index": 4,
+  "jenis": "teriak",
+  "pembicara": "Rorona",
+  "jp": "ふごうっ！",
+  "en": "Hmgh!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う、うぐぐ…くーちゃん…\nいきなり体当たりは、やめてって…",
+  "en": "Ugh...Cory... Don't tackle me like\nthat..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "なによ。暗い顔して歩いてたから\n元気付けてあげたんじゃない。\n感謝してほしいくらいだわ",
+  "en": "What? I was just trying to cheer you<CLNR><CLNR><CLNR><CLNR>\nup, since you looked sad. You should\nbe thanking me instead."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、そうなんだ。元気付けてくれたんだ…\nうん！ありがとう！元気出てきたよ！",
+  "en": "Oh, you were trying to cheer me\nup? ...Hehe, thanks! I do feel\nbetter now!"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "…単純というか、バカというか…",
+  "en": "...Simple minded? ...Or just\nplain dumb?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？なに？",
+  "en": "Huh? What did you say?"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "こっちの話よ。\nで、なんであんたはとぼとぼ歩いてたの？\nまたあの女にいじめられた？",
+  "en": "Nothing. So, what's the matter?\nDid that lady do something to you\nagain?"
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "違うよ。あ、でも違わないかも。\nえっとね…",
+  "en": "No. Well, sort of... This guy from\nthe castle came to the workshop\ntoday, and..."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "…なるほど。まあ、当然といえば当然よね。\nあんたのアトリエ、全然客入ってないし",
+  "en": "...Ha! Well, I knew something like\nthat was going to happen. You guys\nhaven't had any customers for days.<CLNR><CLNR><CLNR>"
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うー…まあ、そうなんだけど…",
+  "en": "I know, but..."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "まあ、いいんじゃない。\n別に潰れたって、誰も困らないんだし",
+  "en": "Who cares? If the workshop\ncloses, it won't affect anyone one\nbit."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わたしが困るよ！\nくーちゃん、ひどい！冷たい！",
+  "en": "What about me!? Cory, you're so\nmean!"
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "…ねえ、あんた、なんで自分が\nあのアトリエで働くことになったか\n忘れたの？",
+  "en": "...Do you remember the reason\nwhy you started working there\nto begin with?"
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "忘れてないよ。わたしが小さい時\nお父さんとお母さんが病気になって、\nその薬を師匠に作ってもらって…",
+  "en": "Of course. My parents got sick when\nI was little, and Master gave us the<CLNR><CLNR><CLNR><CLNR>\nmedicine to heal them."
+ },
+ {
+  "index": 18,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "うん、それで？",
+  "en": "Yeah...and?"
+ },
+ {
+  "index": 19,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "でもわたしお金がなかったから、\nつい体で払います！って言っちゃって。\nそれから、住み込みで働くことに…",
+  "en": "But we didn't have any money\nto pay for it, so I decided to　　　　　\nhelp her out at the workshop..."
+ },
+ {
+  "index": 20,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "そうよね。じゃあ、アトリエが潰れたら\nあんたはどうなるの？",
+  "en": "Okay, so what'll happen\nif the workshop is closed\ndown?"
+ },
+ {
+  "index": 21,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "どうなるって、アトリエで働けなくなるし、\nそしたら家に帰って…あー！",
+  "en": "...I wouldn't be able to work at　　　　\nthe workshop, so I'd have to\ngo home. Ohh!"
+ },
+ {
+  "index": 22,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "そーゆーこと。困るのはあの女だけでしょ。\n潰れるついでに、この国からも\n出てってくれたらなおいいんだけどね",
+  "en": "See? No one's gonna care if the\nworkshop is gone, along with that\nlady."
+ },
+ {
+  "index": 23,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そ、それはさすがに師匠がかわいそうかも…",
+  "en": "That's kind of sad..."
+ },
+ {
+  "index": 24,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ふん、かわいそうなもんですか。\n…で、そのこと、あの女はもう知ってるの？",
+  "en": "Why? ...Does she even know\nabout this?"
+ },
+ {
+  "index": 25,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ううん。今から言いに行くところ",
+  "en": "No. I was about to go tell her."
+ },
+ {
+  "index": 26,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "そ。なら、あたしもついてってあげるわ。\nあの女がどんな顔するか…あー、楽しみ！",
+  "en": "Hmm, then I'll come with you. I can't<CLNR><CLNR><CLNR><CLNR>\nwait to see the look on her face when\nshe finds out about this! Hahaha!"
+ },
+ {
+  "index": 27,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "くーちゃん…\nもうちょっと師匠と仲良くしてくれても…",
+  "en": "Cory... Can't we all just get\nalong?"
+ },
+ {
+  "index": 28,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "無理に決まってんでしょ！\nほら、さっさと行くわよ！",
+  "en": "No way! C'mon, let's go!"
+ }
+]

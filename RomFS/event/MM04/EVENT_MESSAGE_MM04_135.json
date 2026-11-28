@@ -1,0 +1,16 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ふう、終わったあー…",
+  "en": "*sigh* That's it, huh?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "いきなりでバタバタしちゃったけど、\n結構面白かったかも…",
+  "en": "That was actually pretty fun..."
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はーい。あ、ステルクさん。\nどうしたんですか？",
+  "en": "Hello. Oh, Sterk? What's going\non?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "期日が近づいてきたからな。\n念のため様子を見に来たんだが…\n調子はどうだ？",
+  "en": "The deadline for the assignment is\ncoming up. I'm just checking to see<CLNR><CLNR><CLNR>\nhow you're doing."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "えーっと…\nなんとかなりそう、かな？多分…",
+  "en": "Umm...I think I'll be okay..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "頼りない返事だな",
+  "en": "You don't sound too\nconfident."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う…すみません。あんまり自信なくて…",
+  "en": "I'm sorry... I'm just a little　　\nworried."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "これは騎士としてではなく私個人の意見だが、\nできればこのアトリエには\n潰れて欲しくないと思っている",
+  "en": "Personally, I don't want this　　　　\nworkshop to close down."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "だから君には期待しているのだが…\nアストリッドも、きっとそうだろう",
+  "en": "I'm counting on you. And I'm sure\nAstrid is, too."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "ステルクさん…\nごめんなさい、弱気なこと言っちゃって。\nわたし、ちゃんとやってみせます！",
+  "en": "Sterk... Thank you. I'll do my\nbest!"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ、頼む。では、今日はこれで失礼する。\n作業の邪魔をしても悪いからな",
+  "en": "Great. Well, I'm gonna let you\nget back to work then."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…なんか、ちょっとだけ元気出てきたかも。\nよーし、がんばるぞー！",
+  "en": "...I feel a little better now. Alright,\nlet's do this!"
+ }
+]

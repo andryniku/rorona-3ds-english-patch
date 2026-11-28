@@ -1,0 +1,198 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "錬金術をやるには材料が必要…\nって、本に書いてあったけど、\nアトリエにはほとんど残ってないし…",
+  "en": "I need ingredients to synthesize,\nbut there aren't that many left at\nthe workshop..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "お店でも買えると思うけど、\nお金ないし…やっぱり\n自分で採りに行くしかないのかなあ",
+  "en": "I'm sure I could buy them from the\nshops, but I don't have any money... I<CLNR><CLNR><CLNR>\nguess I'll have to gather them myself."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "でも、街の外ってモンスターとか出て、\n危ないっていうし…うーん…",
+  "en": "But I heard that there are a\nbunch of monsters outside of\ntown..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "決めた！悩んでても仕方ないし、\nちょっと様子を見てこようっと。\n危なかったらすぐ帰ってくればいいし",
+  "en": "Oh well! I should just go check it\nout. I'll just come back if it's too　　　　\ndangerous."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ロロナ？こんなとこで何してんの？",
+  "en": "Rorona? What are you doing\nhere?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、くーちゃん。\nえっとね、ちょっとそこまで\n錬金術の材料を採りに行こうと思って",
+  "en": "Cory! Um, I was gonna go gather\nsome ingredients to synthesize\nstuff."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "は？そこまでって…街の外に？",
+  "en": "What? You mean outside of\ntown?"
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うん",
+  "en": "Mmhm."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "ば…ばっかじゃないの！\n街の外にはモンスターが\nうろうろしてんのよ！？",
+  "en": "A-are you really that stupid!? You\nknow that there are monsters out\nthere, right!?"
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "あんたみたいに、とろくさくて\n弱っちいのが一人でのこのこ出てったら、\nあっという間にやられちゃうわよ！！",
+  "en": "Someone as weak and\nclumsy as you would get killed\ninstantly!"
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う…わ、わたしだって、\nモンスターと戦うくらい一人でも…",
+  "en": "Hrrmm... I know how to protect\nmyself..."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "無理よ！そこら辺の子供とケンカしても\n負けるくせに何言ってんの！",
+  "en": "No you don't! You don't even know\nhow to protect yourself from a\nlittle child!"
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "う、ううう…でもでも、\n材料がないと調合できないし、\n調合できないとアトリエが…",
+  "en": "Hrrrmmm... But, I can't synthesize\nwithout ingredients! And if I can't<CLNR><CLNR><CLNR>\nsynthesize, the workshop will..."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "それは…はあ、しょうがないわね。\nあたしも一緒に行ってあげる",
+  "en": "*sigh* ...Fine. I'll come with\nyou."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？で、でも…",
+  "en": "Are you sure...?"
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "遠慮なんてするんじゃないわよ。\n人の好意は素直に受け取っておきなさい",
+  "en": "Don't turn me down. Just go with\nthe flow."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そうじゃなくて…くーちゃんと一緒でも、\nあんまり頼もしくない…",
+  "en": "No! I mean...I don't know if\ngoing with you will make any\ndifference..."
+ },
+ {
+  "index": 17,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "あんた一人より百倍マシよ！！",
+  "en": "It's so much better than going\nalone!"
+ },
+ {
+  "index": 18,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "クーデリアが仲間になりました。",
+  "en": "Cordelia has joined the party."
+ },
+ {
+  "index": 19,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "ロロナは一度に二人まで\n仲間を雇うことができます。",
+  "en": "Rorona is able to hire up to two people\nto join the party."
+ },
+ {
+  "index": 20,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "今はクーデリアしか仲間になってくれる人は\nいませんが、色々な人に出会うことによって、\n仲間になる相手も増えていきます。",
+  "en": "Cordelia is the only person available so\nfar, but more people will be able to join\nas you meet more people."
+ },
+ {
+  "index": 21,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "雇った仲間は、\n探索地に行く時についてきてくれて、\n一緒に敵と戦ってくれます。",
+  "en": "Once you hire a party member, he/she\nwill come to the gathering points with\nyou and will help you fight monsters."
+ },
+ {
+  "index": 22,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "ただし、仲間をつれていくには、\n一回出かけるごとに賃金を\n払う必要があります。",
+  "en": "Hiring a party member means that you\nhave to pay a fee each time."
+ },
+ {
+  "index": 23,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "お金が足りない時は、\n仲間をつれていくことはできません。",
+  "en": "You can't hire anyone if you don't have\nenough money."
+ },
+ {
+  "index": 24,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "仲間を誘う時は、\n仲間になってほしい人に話しかけて\n「仲間にする」を選んでください。",
+  "en": "To hire a person, talk to him/her then\nselect Invite."
+ },
+ {
+  "index": 25,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "逆に仲間から外したい時は、\n仲間に話しかけて「別れる」を選んでください。",
+  "en": "To remove a party member, go to\nStatus from the Main Menu, then select\nRemove."
+ },
+ {
+  "index": 26,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "詳しくはメニューの図鑑から、\n仲間についてのヘルプを確認してください。",
+  "en": "Please view the Library in the Main\nMenu for more details on Party\nMembers."
+ },
+ {
+  "index": 27,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "採取のチュートリアルを見ますか？",
+  "en": "Would you like to view the Gathering\nTutorial?"
+ }
+]

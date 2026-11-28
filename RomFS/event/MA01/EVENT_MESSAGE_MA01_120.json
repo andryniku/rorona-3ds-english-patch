@@ -1,0 +1,58 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うわあ…なんだか、どきどきするね。\n街の外に出るのって、子供の時以来かも",
+  "en": "I'm kinda scared... It's been so\nlong since the last time I've been\noutside of town."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "ID 2",
+  "jp": "こんな近所の森でビビってんじゃないわよ。\nほら、材料を採りに来たんでしょ。\nさっさと集めちゃいなさい",
+  "en": "Oh, stop it. We're just in the　　　　\nnearby forest. Now hurry up\nand gather your ingredients."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、うん",
+  "en": "Okay."
+ },
+ {
+  "index": 3,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "探索地にあるアイコンを調べると、\n材料を入手することができます。",
+  "en": "Access the icons at the gathering points\nto gather ingredients."
+ },
+ {
+  "index": 4,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "入手できるアイテムのリストが\n表示されるので、\n持ち帰りたい物を選択してください。",
+  "en": "Select whichever items you want to\ntake from the list at the top right of\nthe screen."
+ },
+ {
+  "index": 5,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "ただし、ロロナのカゴは\n６０個までしかアイテムが入りません。",
+  "en": "Rorona's Basket can hold up to 60\nitems."
+ },
+ {
+  "index": 6,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "それを超える場合は今拾った材料を諦めるか、\nカゴの中のアイテムのどれかと\n入れ替えなくてはいけません。",
+  "en": "To add more items to a full Basket, you\nhave to give up some items that you\nhave already gathered."
+ },
+ {
+  "index": 7,
+  "jenis": "narasi",
+  "pembicara": null,
+  "jp": "詳しくは、メニューの図鑑から\n採取についてのヘルプを確認してください。",
+  "en": "Please view the Library in the Main\nMenu for more details on Gathering."
+ }
+]

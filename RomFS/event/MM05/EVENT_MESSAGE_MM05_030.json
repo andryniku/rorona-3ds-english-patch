@@ -1,0 +1,16 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "今から出かけたら、\nお城の依頼に間に合わなくなっちゃうな…",
+  "en": "I shouldn't go anywhere.\nOtherwise, I'll miss the deadline\nfor my assignment..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "今から始めたら、\nお城の依頼に間に合わなくなっちゃうな…",
+  "en": "I shouldn't start this. Otherwise,\nI'll miss the deadline for my\nassignment..."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "土地を肥沃にするための栄養剤…",
+  "en": "Fertilizer..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ、すまないが時間がないので、\n詳しい説明は省かせてもらう。\nああ、それと",
+  "en": "Unfortunately, I'm too short on time to<CLNR><CLNR><CLNR>\ngo into the details right now, but keep\none thing in mind..."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい。なんですか？",
+  "en": "Y-Yes?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "王国祭の間くらいは、\n君も仕事を忘れて楽しんで欲しい。\nその為に、私が今苦労しているのだからな",
+  "en": "Just go enjoy yourself and don't worry\nabout work during the festival. Then all<CLNR><CLNR><CLNR>\nof my hard work would've paid off."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "…はい。ありがとうございます！",
+  "en": "Thank you!"
+ }
+]

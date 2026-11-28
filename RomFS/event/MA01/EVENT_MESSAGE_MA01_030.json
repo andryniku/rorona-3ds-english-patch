@@ -1,0 +1,72 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "もう、師匠ってば…\nなんでわたしが、お城に行かないと…\n大体、師匠はいっつも…",
+  "en": "Why do I have to do this? I\nmean, she always makes me do\neverything..."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "って、文句言ってる内に着いちゃった…\n考えてみたら、お城に来るのって初めてかも",
+  "en": "*sigh* Am I here already...? I\nthink this is the first time I've　　　　\never been to the castle."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うう、なんか緊張してきた。\nさっきの人、なんかおっかない顔してたし…",
+  "en": "*shiver* I'm getting nervous.\nThat messenger guy was\nscary..."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "おっかないって、誰が？",
+  "en": "Who was scary?"
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わああ！び、びっくりしたあ…",
+  "en": "Ahhh! Y-you scared me...!"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "ごめんなさい、驚かせちゃったみたいね。\n何か用事かしら？\n私のお客さん、って感じじゃなさそうだけど",
+  "en": "Hmhm, sorry about that. Can I\nhelp you? You don't look like one\nof my clients."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、わたし、アトリエから来たんですけど、\nさっきお城に来るように言われて…",
+  "en": "I-I'm actually from the workshop...\nThis guy..."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、いけない。あの人の名前\n聞いてなかった。だから、えーっと…",
+  "en": "Oh no, I forgot to get his name...\nUmm, well..."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 69",
+  "jp": "アトリエ…？\nあー、はいはい。大体分かったわ。\nついてきて。案内してあげるから",
+  "en": "The workshop? Oh, I know what's\ngoing on now. Come with me. I'll show<CLNR><CLNR><CLNR><CLNR>\nyou the way."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "は、はい。ありがとうございます！",
+  "en": "Uh, okay. Thank you!"
+ }
+]

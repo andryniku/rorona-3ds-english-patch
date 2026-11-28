@@ -1,0 +1,121 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "え？い、いいんですか？\nこんなに高い評価で…",
+  "en": "Really...? I did that well?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ、錬金術についてはよく分からないが、\nおそらく十分だろう、との判断らしい",
+  "en": "Well, it does say, \"We don't know\nmuch about alchemy, but we think it<CLNR><CLNR><CLNR><CLNR>\nwas satisfactory.\""
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "なんか…おそらく、とか、らしい、とか…\nあんまり褒められてないような…",
+  "en": "Umm...so should I be proud of\nthat?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "…確かに曖昧な表現が多いな。\n正直申し訳ない",
+  "en": "...I know the comment sounds\nvague, so I apologize."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "だが、今後の君の活躍によっては、\nこの評価が間違ってなかったことが\n証明されるだろう",
+  "en": "But if you keep this up, you'll be\nable to prove that this comment\nis true."
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "そうなるといいんですけど…",
+  "en": "I hope so..."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "そうなることを期待している。\nでは、次の依頼の話に移るとしよう",
+  "en": "I'm counting on you. Now,\nlet's talk about the next\nassignment."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "えっと…普通の評価、ですよね？",
+  "en": "Umm...it wasn't that bad,\nright?"
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "そうだな。錬金術については\nよく分からないが、それでももう少し\nがんばれただろう、との判断らしい",
+  "en": "Well, it says, \"We don't know much\nabout alchemy, but we feel that you<CLNR><CLNR><CLNR>\ncould've done a little better.\""
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "すみません…\n結構がんばったつもりなんですけど",
+  "en": "I'm sorry...but I tried my best."
+ },
+ {
+  "index": 10,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "逆に言えば、君はそれだけの仕事を\n期待されているということだ。\n次は、見事その期待に応えてほしい",
+  "en": "I'm sure this only goes to show that<CLNR><CLNR><CLNR>\nwe have high expectations of you. I\nhope you can meet them."
+ },
+ {
+  "index": 11,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "では、その依頼の内容だが…",
+  "en": "Now, let's talk about the next\nassignment."
+ },
+ {
+  "index": 12,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "うっ…これは…",
+  "en": "Ugh..."
+ },
+ {
+  "index": 13,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "極めて厳しい評価となった。\n理由は君自身が一番分かっていると思うが…",
+  "en": "This may be harsh on you,　　　　　\nbut I'm sure you know why."
+ },
+ {
+  "index": 14,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "はい…ごめんなさい…",
+  "en": "Yeah...I'm sorry..."
+ },
+ {
+  "index": 15,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "あまりとやかく言うつもりはないが、\nこのような評価が続けば、アトリエの存続が\n危うくなるということは忘れないでほしい",
+  "en": "I don't want to keep reminding you,\nbut don't forget about the risk you're<CLNR><CLNR><CLNR>\ncausing for your workshop."
+ },
+ {
+  "index": 16,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "さて。それでは\n次の依頼の話に移るとしようか",
+  "en": "Anyway, let's move on to the\nnext assignment."
+ }
+]

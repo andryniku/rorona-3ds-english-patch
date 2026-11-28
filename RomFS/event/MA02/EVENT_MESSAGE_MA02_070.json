@@ -1,0 +1,72 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "それではロロナのこと、\nよろしくお願いします",
+  "en": "Please take good care of our\ndaughter."
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "ああ。言われなくとも、\n今まで以上に可愛がってやる。\n心配は要らん",
+  "en": "Don't mention it. I'll be sure to　　　　\ntake really good care of her."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "助かります。\nああ、ロロナは本当に幸せ者ね。\nこんな立派なお師匠様の下で働けて",
+  "en": "Thank you. Rorona is so lucky\nto have such a great master\nas you."
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "うむ。ご両親は人を見る目があるな",
+  "en": "Hmhm, I'm glad you see that in\nme."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "しかし、あまり気を使う必要はないぞ。\nわざわざ旅行になど出かけなくても…",
+  "en": "But you two don't need to\nleave town, you know?"
+ },
+ {
+  "index": 5,
+  "jenis": "dialog",
+  "pembicara": "ID 68",
+  "jp": "…あの子は甘えん坊ですから。\nこういう時は傍にいない方がいいんですよ",
+  "en": "...It'll be better for her that we\nwon't be here for her to run into\naround town."
+ },
+ {
+  "index": 6,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "それにまあ、二人だけで\n旅行したかったってのは本当ですし。\n特別に気を使ったってことでもないですよ",
+  "en": "Plus, we really want to go on a\ntrip together alone."
+ },
+ {
+  "index": 7,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "…そうか。では、道中気をつけてな",
+  "en": "...I see. Then have a safe trip."
+ },
+ {
+  "index": 8,
+  "jenis": "dialog",
+  "pembicara": "ID 67",
+  "jp": "ええ。それじゃ行ってきます",
+  "en": "Thank you. We'll see you when\nwe get back."
+ },
+ {
+  "index": 9,
+  "jenis": "dialog",
+  "pembicara": "Astrid",
+  "jp": "…あの親にしてあの子あり、か。\nまったく、ロロナは周りの人間に\n恵まれすぎだな",
+  "en": "...Hmmm, Rorona is very\nfortunate to have parents like\nthem."
+ }
+]

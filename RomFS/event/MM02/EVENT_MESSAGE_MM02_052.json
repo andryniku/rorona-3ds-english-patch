@@ -1,0 +1,37 @@
+[
+ {
+  "index": 0,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "一冊のレシピから、\nできるだけアイテムを…？",
+  "en": "Make as many items as\npossible from a recipe book?"
+ },
+ {
+  "index": 1,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ。これがそのレシピだ。\n城の宝物庫に長いこと放置されていたらしい",
+  "en": "Here's the book. It's been stored\naway in the storage room for a\nlong time."
+ },
+ {
+  "index": 2,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "あ、ありがとうございます。\nえっと、ここに書かれている物なら、\n何を作ってもいいんですか？",
+  "en": "Th-thank you. Um, so I can\nmake anything that's written\nin here?"
+ },
+ {
+  "index": 3,
+  "jenis": "dialog",
+  "pembicara": "Sterk",
+  "jp": "ああ。正直なところ我々では、その本に\n何が記されているかもよく分からないからな。\n君の判断に任せる",
+  "en": "Yeah. We don't even know what kind\nof items are in there. We'll leave it to<CLNR><CLNR><CLNR>\nyou to make your decisions."
+ },
+ {
+  "index": 4,
+  "jenis": "dialog",
+  "pembicara": "Rorona",
+  "jp": "わたしの判断…\nそれはそれでプレッシャーだなあ…",
+  "en": "My decisions... That's so much\npressure..."
+ }
+]
