@@ -39,6 +39,8 @@ Some menu terms and other text had to be shortened or adjusted to fit the 3DS's 
 11. Select your ROM folder and output folder, choose whatever ROM format you want (I recommend Descrypted CCI)  then click **Build**.
 12. Done!
 
+### Only works with 0.2.0 version. Don’t update the game if you want to use this patch.
+
 ## Disclaimer
 This patch is only tested using Azahar emulator on PC and not tested on actual hardware ATM.
 Use this patch at your own risk. I'm not responsible for any damage, data loss, or other issues that may occur to your 3DS or any of your device while installing or using this patch.
