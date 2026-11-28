@@ -1,0 +1,32 @@
+[
+ {
+  "pane": "TextBox_ko_OFF",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "pane": "TextBox_ExNum_ON_00",
+  "jp": "枚",
+  "en": ""
+ },
+ {
+  "pane": "TextBox_Ex_ON_00",
+  "jp": "引換券",
+  "en": "Voucher"
+ },
+ {
+  "pane": "TextBox_ko_ON",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "pane": "TextBox_Ex_ON",
+  "jp": "引換券",
+  "en": "Voucher"
+ },
+ {
+  "pane": "TextBox_ExNum_ON",
+  "jp": "枚",
+  "en": ""
+ }
+]

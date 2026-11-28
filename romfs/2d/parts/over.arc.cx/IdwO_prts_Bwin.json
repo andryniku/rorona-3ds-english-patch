@@ -1,0 +1,62 @@
+[
+ {
+  "pane": "TxtBx_Line0_Head",
+  "jp": "数量",
+  "en": "Quantity"
+ },
+ {
+  "pane": "TxtBx_Line0_Tail",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "pane": "TxtBx_Line1_Head",
+  "jp": "報酬額",
+  "en": "Reward"
+ },
+ {
+  "pane": "TxtBx_Line2_Head",
+  "jp": "依頼主",
+  "en": "Client"
+ },
+ {
+  "pane": "TxtBx_Line3_Head",
+  "jp": "交友値",
+  "en": "Friendship"
+ },
+ {
+  "pane": "TxtBx_Line4_Head",
+  "jp": "現在の所持数",
+  "en": "Owned"
+ },
+ {
+  "pane": "TxtBx_Line4_Tail",
+  "jp": "個",
+  "en": ""
+ },
+ {
+  "pane": "TxtBx_Line5_Head",
+  "jp": "期日",
+  "en": "Due Date"
+ },
+ {
+  "pane": "TxtBx_Line5_Month",
+  "jp": "月",
+  "en": "/"
+ },
+ {
+  "pane": "TxtBx_Line5_Day",
+  "jp": "日",
+  "en": ""
+ },
+ {
+  "pane": "TxtBx_Line5_NoLimit",
+  "jp": "無期限",
+  "en": "No Limit"
+ },
+ {
+  "pane": "TxtBx_Line6_Head",
+  "jp": "生息地",
+  "en": "Habitat"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "pane": "TextBox_00",
+  "jp": "移動日数   日",
+  "en": "Travel    d"
+ },
+ {
+  "pane": "TextBox_01",
+  "jp": "雇用費   コール",
+  "en": "Fee     Cole"
+ }
+]

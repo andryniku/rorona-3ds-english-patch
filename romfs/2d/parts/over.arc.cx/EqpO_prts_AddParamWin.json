@@ -1,0 +1,12 @@
+[
+ {
+  "pane": "TextBox_StaticTxt_00",
+  "jp": "攻撃力\n防御力\nすばやさ\n火\n雷",
+  "en": "ATK\nDEF\nSPD\nFire\nLtng"
+ },
+ {
+  "pane": "TextBox_StaticTxt_01",
+  "jp": "氷\n土",
+  "en": "Ice\nErth"
+ }
+]
