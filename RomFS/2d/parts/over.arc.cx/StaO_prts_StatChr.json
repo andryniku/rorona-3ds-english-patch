@@ -1,0 +1,82 @@
+[
+ {
+  "pane": "TextBox_ChrName_00",
+  "jp": "ロロナ",
+  "en": "Rorona"
+ },
+ {
+  "pane": "TextBox_ChrName_01",
+  "jp": "ステルク",
+  "en": "Sterk"
+ },
+ {
+  "pane": "TextBox_ChrName_02",
+  "jp": "クーデリア",
+  "en": "Cordelia"
+ },
+ {
+  "pane": "TextBox_ChrName_03",
+  "jp": "イクセル",
+  "en": "Iksel"
+ },
+ {
+  "pane": "TextBox_ChrName_04",
+  "jp": "ジオ",
+  "en": "Gio"
+ },
+ {
+  "pane": "TextBox_ChrName_05",
+  "jp": "タントリス",
+  "en": "Tantris"
+ },
+ {
+  "pane": "TextBox_ChrName_06",
+  "jp": "リオネラ",
+  "en": "Lionela"
+ },
+ {
+  "pane": "TextBox_ChrName_07",
+  "jp": "トトリ",
+  "en": "Totori"
+ },
+ {
+  "pane": "TextBox_ChrName_08",
+  "jp": "メルル",
+  "en": "Meruru"
+ },
+ {
+  "pane": "TextBox_ChrName_09",
+  "jp": "エスティ",
+  "en": "Esty"
+ },
+ {
+  "pane": "TextBox_ChrName_10",
+  "jp": "アストリッド",
+  "en": "Astrid"
+ },
+ {
+  "pane": "TextBox_StaticTxt_00_0",
+  "jp": "HP\nMP\n攻撃力\n防御力\nすばやさ",
+  "en": "HP\nMP\nATK\nDEF\nSPD"
+ },
+ {
+  "pane": "TextBox_StaticTxt_00_1",
+  "jp": "火\n雷",
+  "en": "Fire\nLtng"
+ },
+ {
+  "pane": "TextBox_StaticTxt_00_2",
+  "jp": "氷\n土",
+  "en": "Ice\nErth"
+ },
+ {
+  "pane": "TextBox_StaticTxt_01",
+  "jp": "冒険者Lv\n次のLv\n錬金術Lv\n次のLv",
+  "en": "Adv. Lv\nNext Lv\nAlch. Lv\nNext Lv"
+ },
+ {
+  "pane": "TextBox_StaticTxt_01_fr",
+  "jp": "冒険者Lv\n次のLv\n交友値\n雇用費",
+  "en": "Adv. Lv\nNext Lv\nFriend\nFee"
+ }
+]

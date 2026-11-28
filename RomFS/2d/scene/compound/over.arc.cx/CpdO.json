@@ -1,0 +1,22 @@
+[
+ {
+  "pane": "TextBox_CmpdInfo_L00",
+  "jp": "調合日数    日\n消費ＭＰ\n難易度",
+  "en": "Synth. Days\nMP Used\nDifficulty"
+ },
+ {
+  "pane": "TextBox_GreenLabel_Effec",
+  "jp": "効果一覧",
+  "en": "All Effects"
+ },
+ {
+  "pane": "TextBox_GreenLabel_Item",
+  "jp": "アイテム説明",
+  "en": "Item Info"
+ },
+ {
+  "pane": "TextBox_Title_staticTxt",
+  "jp": "の調合",
+  "en": "Synthesis"
+ }
+]

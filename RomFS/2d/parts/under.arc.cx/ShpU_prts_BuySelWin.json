@@ -1,0 +1,12 @@
+[
+ {
+  "pane": "TextBox_BuySellTxt",
+  "jp": "購入個数",
+  "en": "Buy Qty"
+ },
+ {
+  "pane": "TextBox_StaticTxt",
+  "jp": "個",
+  "en": ""
+ }
+]
