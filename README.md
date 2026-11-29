@@ -25,19 +25,34 @@ Some menu terms and other text had to be shortened or adjusted to fit the 3DS's 
 
 #### No English dub option and no planning to add it.
 
-## How to install the patch
-1. Prepare your legally obtained ROM.
-2. Download the English patch
-3. Download **DotNet3DSToolkit** here:
-   https://github.com/evandixon/DotNet3dsToolkit/releases/tag/1.4.6
-5. Extract **DotNet3DSToolkit** Zip and open `Toolkitform.exe`.
-6. Go to the **Extract** tab, select your ROM and output folder, choose Auto then click **Extract**.
-7. Open your extracted ROM folder.
-8. You should see these two folders inside: `ExeFS` and `RomFS`.
-9. Drag or copy the files from the English patch ZIP into your extracted ROM folder and choose **Overwrite** when prompted.
-10. Go back to `Toolkitform.exe` and this time open the **Build** tab.
-11. Select your ROM folder and output folder, choose whatever ROM format you want (I recommend Descrypted CCI)  then click **Build**.
-12. Done!
+## How to install the patch using xdelta (Recommended)
+
+You can use ROM extractor too, guide in the ZIP.
+ #### What you need
+
+1. Your own DECRYPTED dump of the game in .3ds format
+   (dump it from your cartridge with GodMode9).
+   <br>It must match exactly:
+     <br>SHA-1: c2faff1bc948051772aff2efcf6365adfc5d8f76
+2. A patching tool: xdelta UI or Delta Patcher,
+3. The patch file from this zip: AtelierRorona3DSEngPatch v1.0.1.xdelta
+
+
+ #### How to patch
+ 
+1. Download xdelta here: https://github.com/jmacd/xdelta-gpl/releases/tag/v3.0.11
+2. Put the files in one folder:
+   - Patch  file      : AtelierRorona3DSEngPatch v1.0.1.xdelta
+   - Xdelta exe file  : xdelta3-3.0.11-i686.exe (Rename it to xdelta3.exe)
+   - Original file    : your .3ds dump (Rename it to original.3ds) 
+2. Open CMD from your folder and input this line:<br>
+``` xdelta3 -d -s original.3ds AtelierRorona3DSEngPatch v1.0.1.xdelta Rorona3DS_EN_v1.0.1.3ds ```
+3. Your output files will be : Rorona3DS_EN_v1.0.1.3ds
+4. Done!
+ 
+If the patch fails with a checksum or "source" error, your dump is
+not identical to the one above. Check its SHA-1 first using this line:<br>
+```certutil -hashfile original.3ds SHA1```
 
 ### Only works with 0.2.0 version. Don’t update the game if you want to use this patch.
 
