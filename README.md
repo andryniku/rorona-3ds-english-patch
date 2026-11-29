@@ -46,7 +46,7 @@ You can use ROM extractor too, guide in the ZIP.
    - Xdelta exe file  : xdelta3-3.0.11-i686.exe (Rename it to xdelta3.exe)
    - Original file    : your .3ds dump (Rename it to original.3ds) 
 2. Open CMD from your folder and input this line:<br>
-``` xdelta3 -d -s game.3ds Rorona3DSEngPatch_v1.0.1.xdelta Rorona3DS_EN_v1.0.1.3ds ```
+``` xdelta3 -d -s original.3ds Rorona3DSEngPatch_v1.0.1.xdelta Rorona3DS_EN_v1.0.1.3ds ```
 3. Your output files will be : Rorona3DS_EN_v1.0.1.3ds
 4. Done!
  
