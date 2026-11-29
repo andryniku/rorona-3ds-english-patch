@@ -35,7 +35,7 @@ You can use ROM extractor too, guide in the ZIP.
    <br>It must match exactly:
      <br>SHA-1: c2faff1bc948051772aff2efcf6365adfc5d8f76
 2. A patching tool: xdelta UI or Delta Patcher,
-3. The patch file from this zip: Rorona3DSEngPatch_v1.0.1.xdelta
+3. The patch file: Rorona3DSEngPatch_v1.0.1.xdelta
 
 
  #### How to patch
