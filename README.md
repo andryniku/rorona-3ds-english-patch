@@ -35,19 +35,19 @@ You can use ROM extractor too, guide in the ZIP.
    <br>It must match exactly:
      <br>SHA-1: c2faff1bc948051772aff2efcf6365adfc5d8f76
 2. A patching tool: xdelta UI or Delta Patcher,
-3. The patch file: Rorona3DSEngPatch_v1.0.1.xdelta
+3. The patch file: Rorona3DSEngPatch_v1.0.2.xdelta
 
 
  #### How to patch
  
 1. Download xdelta here: https://github.com/jmacd/xdelta-gpl/releases/tag/v3.0.11
 2. Put the files in one folder:
-   - Patch  file      : Rorona3DSEngPatch_v1.0.1.xdelta
+   - Patch  file      : Rorona3DSEngPatch_v1.0.2.xdelta
    - Xdelta exe file  : xdelta3-3.1.0-x86_64.exe (Rename it to xdelta3.exe)
    - Original file    : your .3ds dump (Rename it to original.3ds) 
 2. Open CMD from your folder and input this line:<br>
-``` xdelta3 -d -s original.3ds Rorona3DSEngPatch_v1.0.1.xdelta Rorona3DS_EN_v1.0.1.3ds ```
-3. Your output files will be : Rorona3DS_EN_v1.0.1.3ds
+``` xdelta3 -d -s original.3ds Rorona3DSEngPatch_v1.0.2.xdelta Rorona3DS_EN_v1.0.2.3ds ```
+3. Your output files will be : Rorona3DS_EN_v1.0.2.3ds
 4. Done!
  
 If the patch fails with a checksum or "source" error, your dump is
