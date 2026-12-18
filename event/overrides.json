@@ -1,0 +1,512 @@
+[
+ {
+  "file": "EVENT_MESSAGE_MA02_120.ebm",
+  "pos": 1,
+  "orig": "Going to gathering points will consume days. Two days will be consumed by going to and returning from the <CLBL>Nearby Forest<CLNR>.",
+  "new": "Traveling to gathering points consumes days. A round trip to the <CLBL>Nearby Forest<CLNR> takes two days."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM06_570.ebm",
+  "pos": 18,
+  "orig": "I was instructed to say, \"You're just embarrassed to wear a swimsuit because you have short limbs and no boobs.\"",
+  "new": "I was told to say, \"You're embarrassed to wear a swimsuit because you have short limbs and no boobs.\""
+ },
+ {
+  "file": "EVENT_MESSAGE_MM11_580.ebm",
+  "pos": 14,
+  "orig": "The previous alchemists of this workshop contributed greatly in industrializing the kingdom for many years.",
+  "new": "The alchemists of this workshop greatly helped industrialize the kingdom for many years."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_010.ebm",
+  "pos": 24,
+  "orig": "Completing Friend Requests won't improve your trust level with the townspeople, but it will enhance your friendships.",
+  "new": "Completing Friend Requests won't raise your trust with the townspeople, but it will deepen your friendships."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_050.ebm",
+  "pos": 11,
+  "orig": "Most of it involves paperwork and dealing with the management, like Senior Esty. Sometimes we patrol the town.",
+  "new": "Mostly paperwork and dealing with management, like Senior Esty. Sometimes we patrol the town."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_140.ebm",
+  "pos": 15,
+  "orig": "Like, \"Oh, my lovely Rorona. Please wipe away your tears. These scars on my body are symbols of my love for you...\"",
+  "new": "Like, \"Oh, my lovely Rorona. Wipe away your tears. These scars on my body are symbols of my love for you...\""
+ },
+ {
+  "file": "EVENT_MESSAGE_QC03_050.ebm",
+  "pos": 17,
+  "orig": "You can question my judgment only after you have made something that will make me moan with pleasure when I eat it.",
+  "new": "You can question my judgment only after you make something that makes me moan with pleasure when I eat it."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_190.ebm",
+  "pos": 13,
+  "orig": "There's nothing more embarrassing than a jealous man. Anyway, even if it's by the King's Orders, you can't have Rorona.",
+  "new": "Nothing is more embarrassing than a jealous man. Anyway, even by the King's Orders, you can't have Rorona."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN02_040.ebm",
+  "pos": 19,
+  "orig": "\"There has only been one instance of this working. However, the actual Homunculus has never been confirmed.\"",
+  "new": "\"It has worked only once. However, the actual Homunculus has never been confirmed.\""
+ },
+ {
+  "file": "EVENT_MESSAGE_YM02_030.ebm",
+  "pos": 9,
+  "orig": "And next thing I knew it was already morning! Do you have any idea how difficult it was for me to do my guard duty the next day?",
+  "new": "And next thing I knew, it was morning! Do you know how hard it was to do my guard duty the next day?"
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_140.ebm",
+  "pos": 0,
+  "orig": "今後の指針に関する簡単なメッセージ<CR>予定地",
+  "new": "A brief message about future guidelines<CR>Planned site"
+ },
+ {
+  "file": "EVENT_MESSAGE_XF02_120.ebm",
+  "pos": 0,
+  "orig": "オープニングからチュートリアルまでの<CR>お話をスキップしますか？",
+  "new": "Do you want to skip the story from the opening to the tutorial?"
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 0,
+  "orig": "アトリエの前で、<CR>家庭菜園ができるようになりました。",
+  "new": "You can now grow a home garden<CR>in front of the Atelier."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 1,
+  "orig": "探索地で、種を拾うことがあります。<CR>家庭菜園に植えてみましょう。",
+  "new": "You may find seeds while exploring.<CR>Try planting them in the home garden."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 2,
+  "orig": "しばらくすると実がなり、<CR>種に応じたアイテムが収穫できます。",
+  "new": "After a while they bear fruit, and you can<CR>harvest items depending on the seed."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 3,
+  "orig": "このとき収穫しなかったアイテムは<CR>また種になります。",
+  "new": "Items you don't harvest this time<CR>will turn back into seeds."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 4,
+  "orig": "種を拾ったときに、<CR>種のレシピも手に入ります。",
+  "new": "When you find a seed,<CR>you also get its recipe."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_040.ebm",
+  "pos": 0,
+  "orig": "タイムカプセルは、<CR>未来のアストリッドとやりとりできる、<CR>時空の歪んだ箱です。",
+  "new": "The Time Capsule is a warped box that lets you exchange items with Astrid of the future."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_040.ebm",
+  "pos": 1,
+  "orig": "アイテムを入れると、<CR>未来のアストリッドが<CR>何か別のアイテムを送り返してきます。",
+  "new": "Put in an item, and Astrid of the future will send back a different item."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_040.ebm",
+  "pos": 2,
+  "orig": "未来に送ったアイテムは、取り戻すことは<CR>できませんが、現在では手に入らない<CR>珍しいアイテムが届くこともあります。",
+  "new": "Items sent to the future can't be taken back, but you may receive rare items not available in the present."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_050.ebm",
+  "pos": 0,
+  "orig": "アイテムの中には、<CR>アトリエに配置できるものがあります。",
+  "new": "Some items can be placed<CR>in the Atelier."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_050.ebm",
+  "pos": 1,
+  "orig": "冒険を有利に進められる、便利なアイテム<CR>ばかりなので、入手したら<CR>アトリエに設置してみましょう。",
+  "new": "They're all handy items that help your adventures, so try placing them once you get them."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_050.ebm",
+  "pos": 2,
+  "orig": "模様替えは、アトリエの日記帳から<CR>行えます。",
+  "new": "You can rearrange from the diary<CR>in the Atelier."
+ },
+ {
+  "file": "EVENT_MESSAGE_YY01_010.ebm",
+  "pos": 0,
+  "orig": "トトリのアトリエ　Ｐｌｕｓのセーブデータが見つかりました。",
+  "new": "A save file from Atelier Totori Plus was found."
+ },
+ {
+  "file": "EVENT_MESSAGE_YY01_010.ebm",
+  "pos": 1,
+  "orig": "トトリの衣装『エプロンドレス』<CR>小物『ホワイトブリム』<CR>を手に入れました。",
+  "new": "You obtained Totori's outfit \"Apron Dress\" and accessory \"White Brim\"."
+ },
+ {
+  "file": "EVENT_MESSAGE_YY01_010.ebm",
+  "pos": 2,
+  "orig": "ＮｅｗＧａｍｅでゲームを開始すると、<CR>トトリの武器『聖なる神翼の杖』が<CR>コンテナに追加されるようになりました。",
+  "new": "If you start with New Game, Totori's weapon \"Holy Wing Staff\" will be added to your container."
+ },
+ {
+  "file": "EVENT_MESSAGE_ZZ01_050.ebm",
+  "pos": 0,
+  "orig": "キャラセリフ<CR>あ",
+  "new": "Character line<CR>A"
+ },
+ {
+  "file": "EVENT_MESSAGE_ZZ01_050.ebm",
+  "pos": 1,
+  "orig": "キャラセリフ（ＳＹＳ２）<CR>あ",
+  "new": "Character line (SYS2)<CR>A"
+ },
+ {
+  "file": "EVENT_MESSAGE_ZZ01_050.ebm",
+  "pos": 2,
+  "orig": "ＢＵＣセリフ<CR>あ",
+  "new": "BUC line<CR>A"
+ },
+ {
+  "file": "EVENT_MESSAGE_ZZ01_050.ebm",
+  "pos": 3,
+  "orig": "ＢＵＣセリフ（ＳＹＳ３）<CR>あ",
+  "new": "BUC line (SYS3)<CR>A"
+ },
+ {
+  "file": "EVENT_MESSAGE_ZZ01_050.ebm",
+  "pos": 4,
+  "orig": "システムセリフ<CR>あ",
+  "new": "System line<CR>A"
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_010.ebm",
+  "pos": 5,
+  "orig": "Then, a traveler who just happened to be visiting the kingdom at the time, showed everyone how to use the Machines.",
+  "new": "Then a traveler visiting the kingdom showed everyone how to use the Machines."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_020.ebm",
+  "pos": 46,
+  "orig": "This game is compatible with Cross-Save.<CR>You can use saved game data between the<CR>games on different platform systems. ",
+  "new": "This game supports Cross-Save.<CR>Saved data can be shared between<CR>games on different platforms."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_040.ebm",
+  "pos": 49,
+  "orig": "No set deadlines, but they are updated every 3 months with the kingdom requests, so complete them before then.",
+  "new": "No deadline, but they refresh every 3 months with the kingdom requests, so finish them before then."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_130.ebm",
+  "pos": 15,
+  "orig": "You will find monsters wandering around the gathering points. A battle will begin if you come in contact with them.",
+  "new": "Monsters roam the gathering points. A battle starts if you touch one."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM04_130.ebm",
+  "pos": 23,
+  "orig": "However, since Rorona wasn't prepared for the contest, her Basket might not be completely empty at the start.",
+  "new": "Since Rorona wasn't ready for the contest, her Basket may not be empty at the start."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM04_510.ebm",
+  "pos": 9,
+  "orig": "Before you go out to gather, please note that your party members have been removed since the Annual Festival.",
+  "new": "Before you gather, note that your party members were removed after the Annual Festival."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM08_510.ebm",
+  "pos": 26,
+  "orig": "Before you go out to gather, please note that your party members have been removed since the Annual Festival.",
+  "new": "Before you gather, note that your party members were removed after the Annual Festival."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM02_510.ebm",
+  "pos": 27,
+  "orig": "Unlike the normal synthesis, Equipment Synthesis will not consume any days. Ingots or Cloth will be needed.",
+  "new": "Unlike normal synthesis, Equipment Synthesis uses no days. Ingots or Cloth are needed."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_150.ebm",
+  "pos": 14,
+  "orig": "Oh hoh! You insignificant bandits. You've got some nice weapons there. Where'd you get them?",
+  "new": "Oh hoh! You petty bandits. Nice weapons. Where'd you get them?"
+ },
+ {
+  "file": "EVENT_MESSAGE_QN04_100.ebm",
+  "pos": 14,
+  "orig": "Sometimes, certain items may be declined from registering. Try improving your friendship with the other shop owners.",
+  "new": "Some items may be refused registration. Raise your friendship with the shop owners."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM07_180.ebm",
+  "pos": 0,
+  "orig": "We finally managed to reverse the effects of the youth potion, and turn Rorona back into herself.",
+  "new": "We finally reversed the youth potion's effects and turned Rorona back to normal."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA02_130.ebm",
+  "pos": 0,
+  "orig": "Gathering points are made up of multiple small maps. You can access the next map by clearing the previous one.",
+  "new": "Gathering points consist of several small maps. Clear one to access the next."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA02_130.ebm",
+  "pos": 1,
+  "orig": "You can go back to the map you cleared as many times as you want. Going to each map will consume one day.",
+  "new": "You can revisit cleared maps any number of times. Each map visited costs one day."
+ },
+ {
+  "file": "EVENT_MESSAGE_YM08_030.ebm",
+  "pos": 5,
+  "orig": "種を調合することで、好きな特性をつけ、さらにそれを収穫物に引き継ぐことで、普通の調合とは違った特性をつけることもできます。",
+  "new": "Synthesize seeds to add traits, then pass them to the harvest for traits normal synthesis can't give."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC05_020.ebm",
+  "pos": 6,
+  "orig": "You look like you're doing well. I expected to find you on your deathbed, since you called me back so suddenly.",
+  "new": "You look well. I expected to find you on your deathbed, since you called me back so suddenly."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC05_030.ebm",
+  "pos": 10,
+  "orig": "Do you know how heart-breaking it is when all you want is for that one person to notice you, but it's impossible?",
+  "new": "Do you know how heart-breaking it is when you just want that one person to notice you, but they never will?"
+ },
+ {
+  "file": "EVENT_MESSAGE_QC05_070.ebm",
+  "pos": 38,
+  "orig": "You're lighter than I thought... You need to get out of that castle more often and exercise...",
+  "new": "You're lighter than I thought... Get out of that castle and exercise more..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC05_080.ebm",
+  "pos": 12,
+  "orig": "I don't blame you. No one would imagine that it was the Minister who was getting shit-faced on the side of a street.",
+  "new": "I don't blame you. Who'd imagine the Minister was getting shit-faced on the side of a street?"
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_020.ebm",
+  "pos": 2,
+  "orig": "Oh well, I like it better when she's not around. Otherwise, she would be picking on me every minute of the day...",
+  "new": "Oh well, I like it better when she's not around. Otherwise, she'd pick on me all day long..."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_040.ebm",
+  "pos": 7,
+  "orig": "With that scary look on your face. You have to be nice to girls, you know? Well...have fun.",
+  "new": "With that scary face? Be nice to girls, you know? Well...have fun."
+ },
+ {
+  "file": "EVENT_MESSAGE_MA01_060.ebm",
+  "pos": 15,
+  "orig": "*sigh* Rorona. And you call yourself her friend? You're gonna have to leave the kingdom, too, if the workshop is closed.",
+  "new": "*sigh* Rorona. And you call yourself her friend? You'll have to leave the kingdom, too, if the workshop closes."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN03_098.ebm",
+  "pos": 5,
+  "orig": "You don't have to say that. Can you imagine me wearing this now? I wouldn't look anything like a weapon shop owner.",
+  "new": "Don't say that. Can you imagine me wearing this now? I wouldn't look like a weapon shop owner."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN01_060.ebm",
+  "pos": 18,
+  "orig": "Oh, what about my alchemy skills? But, I'm already using them to make these pies... *gasp* Maybe she means...",
+  "new": "Oh, what about my alchemy skills? But I'm already using them to make these pies... *gasp* Maybe she means..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN01_140.ebm",
+  "pos": 18,
+  "orig": "No, I'm sure she had a stupid reason for it. There's always a fine line between being a genius and being a dumbass.",
+  "new": "No, I'm sure she had a stupid reason. There's a fine line between being a genius and being a dumbass."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN01_160.ebm",
+  "pos": 13,
+  "orig": "You're a genius. Really! I'm the happiest person in the world, for having such a cute, hard working pupil.",
+  "new": "You're a genius. Really! I'm the happiest person in the world to have such a cute, hard working pupil."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC03_040.ebm",
+  "pos": 4,
+  "orig": "Don't tell me you forgot! You remember what happened, right? Do you have any idea what I went through to make this!?",
+  "new": "Don't tell me you forgot! You remember, right? Do you know what I went through to make this!?"
+ },
+ {
+  "file": "EVENT_MESSAGE_MZ01_140.ebm",
+  "pos": 26,
+  "orig": "I was already taking care of most of the jobs at the workshop back then...but I guess that still wasn't good enough.",
+  "new": "I was already doing most of the jobs at the workshop back then...but I guess that wasn't good enough."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM04_160.ebm",
+  "pos": 41,
+  "orig": "And that's a bigger problem. You're the owner of a shop. You should be more focused on being a professional...",
+  "new": "And that's a bigger problem. You own a shop. You should focus more on being a professional..."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM04_580.ebm",
+  "pos": 14,
+  "orig": "Oh! Remember how I've been telling you about all the strange things that are happening? This must be another one...",
+  "new": "Oh! Remember the strange things I've been telling you about? This must be another one..."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM02_051.ebm",
+  "pos": 10,
+  "orig": "You passed, but you haven't made a good impression with the people of the palace. I hope you can turn that around.",
+  "new": "You passed, but you didn't make a good impression on the palace. I hope you can turn that around."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_010.ebm",
+  "pos": 26,
+  "orig": "I've caused so much trouble. Not only to the shop, but to an innocent girl. This shame shall last my entire bloodline.",
+  "new": "I've caused so much trouble. Not only to the shop, but to an innocent girl. This shame shall last for generations."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_080.ebm",
+  "pos": 24,
+  "orig": "I know there's something about Rorona that attracts people. Something that neither I, nor my master, ever had.",
+  "new": "There's something about Rorona that attracts people. Something neither I, nor my master, ever had."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_090.ebm",
+  "pos": 6,
+  "orig": "Our productivity decreases by 30% with the presence of Grand Master. We should feel lucky that she is not here.",
+  "new": "Our productivity drops by 30% when Grand Master is around. We should feel lucky she is not here."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_090.ebm",
+  "pos": 34,
+  "orig": "You should not expect to have help from others. Without any help, your workload today would have been impossible.",
+  "new": "Don't expect help from others. Without any help, today's workload would have been impossible."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_180.ebm",
+  "pos": 17,
+  "orig": "Openly testing bombs would provoke an outcry from the citizens. And building a test site would cost a lot of money.",
+  "new": "Openly testing bombs would provoke an outcry from the citizens. And a test site would cost a lot of money."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC06_180.ebm",
+  "pos": 18,
+  "orig": "But having unknown outlaws test them out wouldn't cost anything, and if they blow up, only the bandits would get hurt.",
+  "new": "But letting outlaws test them costs nothing, and if they blow up, only the bandits get hurt."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM08_300.ebm",
+  "pos": 16,
+  "orig": "...I expected it to be a little awkward between us after our match, but I guess I shouldn't have worried about it.",
+  "new": "...I thought things would be awkward between us after our match, but I guess I didn't need to worry."
+ },
+ {
+  "file": "EVENT_MESSAGE_MM11_510.ebm",
+  "pos": 3,
+  "orig": "Yeah, but it was a cute mumble. I wish I could've set up an intercom all around town so that everybody could hear you.",
+  "new": "Yeah, but it was a cute mumble. I wish I could've set up an intercom so the whole town could hear you."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN05_040.ebm",
+  "pos": 37,
+  "orig": "(She's not that scary, even though she is a ghost... Wow, she doesn't have feet, either, just like a real ghost...)",
+  "new": "(She's not that scary, even though she's a ghost... Wow, she has no feet, just like a real ghost...)"
+ },
+ {
+  "file": "EVENT_MESSAGE_QN06_080.ebm",
+  "pos": 10,
+  "orig": "I'm here for a job that Esty asked me to do. She's been asking for strange stuff, so I was wondering what they're for...",
+  "new": "I'm here for a job Esty asked me to do. She's been asking for strange stuff, so I wondered what it's for..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC01_080.ebm",
+  "pos": 10,
+  "orig": "Wh-why? Because I needed to get those jobs done! Don't we all go to the castle when we need something done?",
+  "new": "Wh-why? Because I needed those jobs done! Don't we all go to the castle when we need something done?"
+ },
+ {
+  "file": "EVENT_MESSAGE_QC01_120.ebm",
+  "pos": 4,
+  "orig": "She doesn't seem to have the energy to talk back to you anymore. That does not mean that your jokes are not funny.",
+  "new": "She doesn't seem to have the energy to talk back anymore. That doesn't mean your jokes aren't funny."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC01_120.ebm",
+  "pos": 21,
+  "orig": "Sorry, I shouldn't have joked about that. At least you're energized enough to get mad. That's better than someone.",
+  "new": "Sorry, I shouldn't have joked about that. At least you're energized enough to get mad. That's better."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC01_120.ebm",
+  "pos": 34,
+  "orig": "There you go. That's my Lady Cordelia. Well, it's kind of embarrassing for me to propose this idea, but...",
+  "new": "There you go. That's my Lady Cordelia. Well, it's a bit embarrassing to suggest this, but..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC01_140.ebm",
+  "pos": 45,
+  "orig": "We're retreating from that heart-warming scene. It's so emotionally charged that it might melt our brains...",
+  "new": "We're retreating from that heart-warming scene. It's so emotional it might melt our brains..."
+ },
+ {
+  "file": "EVENT_MESSAGE_MZ02_050.ebm",
+  "pos": 23,
+  "orig": "Well, I should be worrying about myself before anyone else... *sigh* Aren't there any decent guys out there?",
+  "new": "Well, I should worry about myself before anyone else... *sigh* Aren't there any decent guys out there?"
+ },
+ {
+  "file": "EVENT_MESSAGE_MZ02_070.ebm",
+  "pos": 73,
+  "orig": "This is not the time for a heart-warming moment. You're supposed to burn with anger against your new rival...",
+  "new": "This is no time for a heart-warming moment. You're supposed to burn with anger at your new rival..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC04_020.ebm",
+  "pos": 34,
+  "orig": "We're the traveling performers. We don't know how long we'll stay, but I'm sure we'll see each other often, for a while!",
+  "new": "We're traveling performers. We don't know how long we'll stay, but I'm sure we'll see each other often!"
+ },
+ {
+  "file": "EVENT_MESSAGE_QC04_150.ebm",
+  "pos": 12,
+  "orig": "I'm not too familiar with this, but it's irresponsible of you two to do this without an explanation, don't you think?",
+  "new": "I don't know much about this, but it's irresponsible of you two to do this without explaining, isn't it?"
+ },
+ {
+  "file": "EVENT_MESSAGE_QC04_160.ebm",
+  "pos": 5,
+  "orig": "If she didn't mind having them around, there wouldn't be a problem. They're not causing any harm to her, physically.",
+  "new": "If she didn't mind having them around, there'd be no problem. They aren't hurting her, physically."
+ },
+ {
+  "file": "EVENT_MESSAGE_QN07_020.ebm",
+  "pos": 10,
+  "orig": "Hehe. I get them through a special hook up. The owner before you was never interested in buying them, though.",
+  "new": "Hehe. I get them through a special hook up. The owner before you never wanted to buy them, though."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_020.ebm",
+  "pos": 14,
+  "orig": "...I'm not trying to look angry, but I guess that's something I'll have to work on. Anyway, back to the topic at hand...",
+  "new": "...I'm not trying to look angry, but I guess I'll have to work on that. Anyway, back to the topic..."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_090.ebm",
+  "pos": 29,
+  "orig": "...Do I have to spell it out for you? Geez, you just don't get it. Wake me up before dinner. I'm going back to sleep.",
+  "new": "...Do I have to spell it out? Geez, you just don't get it. Wake me up before dinner. I'm going back to sleep."
+ },
+ {
+  "file": "EVENT_MESSAGE_QC02_160.ebm",
+  "pos": 13,
+  "orig": "It hasn't been that long ago, but your muscles have gotten so stiff... You were much more flexible ten years ago.",
+  "new": "It hasn't been long, but your muscles have gotten so stiff... You were more flexible ten years ago."
+ }
+]
